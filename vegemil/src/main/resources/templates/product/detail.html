@@ -110,7 +110,8 @@
 					<ul class="info_ul_bottom mt30">
 						<li th:if="${product.recommender} != null">
 							<p class="f16 fw400">추천인 </p>
-							<p class="f14 fw400 gray04" th:text="${product.recommender}"></p>
+							<p class="f14 fw400 gray04" th:if="${product.pIdx == 31}" th:utext="${product.recommender}"></p>
+							<p class="f14 fw400 gray04" th:unless="${product.pIdx == 31}" th:text="${product.recommender}"></p>
 						</li>
 						<li th:if="${product.tip} != null">
 							<p class="f16 fw400">활용팁</p>
