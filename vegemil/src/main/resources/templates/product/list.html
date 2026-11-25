@@ -238,7 +238,7 @@
 											<div class="prd-key mt20"><span class="key-green" th:text="${product.categoryName}"></span> <span class="key-white" th:text="${product.subCategoryName}"></span></div>
 											<p class="prd-name f27 fw500 black mt30" th:utext="${product.pName}"></p>
 																			
-											<p class="prd-subTxt f14 gray04 mt20 center lh160" th:if="${product.thumbTextField == 'tip' and product.pIdx == 31}" th:utext="${product.tip}"></p>
+											<p class="prd-subTxt f14 gray04 mt20 center lh160" th:if="${product.thumbTextField == 'tip' and product.pIdx == 31}">비타민 C&amp;D 그리고 아연을 담아,<br>맛과 영양을 한 팩에!</p>
 											<p class="prd-subTxt f14 gray04 mt20 center lh160" th:if="${product.thumbTextField == 'tip' and product.pIdx != 31}" th:text="${product.tip}"></p>
 											<p class="prd-subTxt f14 gray04 mt20 center lh160" th:if="${product.thumbTextField == 'description'}"th:text="${product.description}"></p>
 										</a>
