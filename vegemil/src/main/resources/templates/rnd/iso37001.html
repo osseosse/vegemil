@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="ko" xmlns:th="http://www.thymeleaf.org"
+      xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout"
+      xmlns:sec="http://www.thymeleaf.org/extras/spring-security">
+<title>정식품 ISO 37001 · 37301 인증</title>
+<head th:replace="fragments/head :: headFragment"></head>
+<link href="/common/css/iso37001.css?ver=1.0" rel="stylesheet">
+<body class="iso-page">
+<!-- ================================ Header ================================ -->
+<header class="white" th:replace="fragments/mainHeader :: headerFragment"></header>
+<!-- ================================ // Header ================================ -->
+<!-- ================================ 
+		Content
+================================ -->
+  <main id="content" class="iso-cert">
+    <section class="iso-hero" aria-labelledby="iso-title">
+      <div class="iso-container iso-hero-inner">
+        <div class="iso-hero-copy">
+          <p class="iso-eyebrow">R&amp;D <span aria-hidden="true">/</span> GENERAL CERTIFICATION</p>
+          <h1 id="iso-title">ISO 37001 · 37301 <span>인증</span></h1>
+          <p class="iso-hero-message">원칙을 지키는 경영,<br>신뢰로 이어지는 정식품.</p>
+          <p class="iso-hero-description">국제 기준에 부합하는 부패방지·규범준수경영시스템</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="contant1460 iso-site-tabs">
+      <nav class="subMenu" aria-label="일반인증현황">
+        <p class="btnSubLeft"><a href="/rnd/iso" aria-label="이전 인증: ISO 45001"><img src="https://image.edaymall.com/images/dcf/vegemil/img/ico/ico_grayLeft.png" alt="이전"><span class="f13 fw400 gray04">Back</span></a></p>
+        <ul class="submenuUL d3">
+          <li class="f18 fw500"><a href="/rnd/ccm"><span>CCM 인증</span></a></li>
+          <li class="f18 fw500"><a href="/rnd/epd"><span>환경성적표지 인증</span></a></li>
+          <li class="f18 fw500"><a href="/rnd/iso"><span>ISO 45001 인증</span></a></li>
+          <li class="f18 fw500 active" style="width:auto; white-space:nowrap"><a href="/rnd/iso37001" aria-current="page"><span>ISO 37001·37301 인증</span></a></li>
+          <li class="f18 fw500"><a href="/rnd/family"><span>가족친화기업 인증</span></a></li>
+        </ul>
+        <p class="btnSubRight"><a href="/rnd/family" aria-label="다음 인증: 가족친화기업"><span class="f13 fw400 gray04">Next</span><img src="https://image.edaymall.com/images/dcf/vegemil/img/ico/ico_grayRight.png" alt="다음"></a></p>
+      </nav>
+    </div>
+
+    <section class="iso-section iso-overview" id="iso-overview" aria-labelledby="iso-overview-title">
+      <div class="iso-container">
+        <div class="iso-section-heading">
+          <p class="iso-eyebrow">GLOBAL STANDARDS</p>
+          <h2 id="iso-overview-title">ISO 37001 · 37301 이란?</h2>
+          <p class="iso-section-intro">투명한 경영과 책임 있는 실천을 위한 두 가지 국제표준입니다.</p>
+        </div>
+        <div class="iso-standards">
+          <article class="iso-standard">
+            <p class="iso-standard-code">ISO <strong>37001</strong></p>
+            <h3>부패방지경영시스템</h3>
+            <p class="iso-standard-english" lang="en">Anti-bribery Management System</p>
+            <p class="iso-standard-description">조직 운영 과정에서 발생할 수 있는 뇌물·부패 리스크를 사전에 예방·탐지하고 대응하기 위한 체계를 규정한 국제표준입니다.</p>
+            <ul class="iso-keywords" aria-label="부패방지경영 핵심 항목">
+              <li>부패 리스크 평가</li><li>실사(Due Diligence)</li><li>재무·비재무 통제</li><li>제보 및 조사</li>
+            </ul>
+          </article>
+          <span class="iso-plus" aria-hidden="true">+</span>
+          <article class="iso-standard iso-standard-compliance">
+            <p class="iso-standard-code">ISO <strong>37301</strong></p>
+            <h3>규범준수경영시스템</h3>
+            <p class="iso-standard-english" lang="en">Compliance Management System</p>
+            <p class="iso-standard-description">조직이 지켜야 할 법규·규정·윤리 기준 등 규범준수 의무를 파악하고 체계적으로 관리·이행하기 위한 국제표준입니다.</p>
+            <ul class="iso-keywords" aria-label="규범준수경영 핵심 항목">
+              <li>준수의무 식별</li><li>컴플라이언스 리스크 평가</li><li>교육·의사소통</li><li>성과평가 및 개선</li>
+            </ul>
+          </article>
+        </div>
+        <div class="iso-integrated">
+          <p class="iso-integrated-label">ONE INTEGRATED<br>MANAGEMENT SYSTEM</p>
+          <p>정식품은 두 국제표준을 <strong>하나의 통합 경영시스템</strong>으로 구축하여<br class="iso-desktop-break"> 부패 예방과 규범준수를 함께 관리합니다.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="iso-section iso-commitment" aria-labelledby="iso-commitment-title">
+      <div class="iso-container iso-commitment-grid">
+        <div class="iso-commitment-copy">
+          <p class="iso-eyebrow">OUR COMMITMENT</p>
+          <h2 id="iso-commitment-title">국제 기준으로 완성한<br>윤리·준법경영의 기반</h2>
+          <p class="iso-commitment-description">당사는 <strong>2026년 10월 30일</strong> ISO 37001(부패방지경영시스템)과 ISO 37301(규범준수경영시스템) 통합 인증을 획득하여 <em>국제 기준에 부합하는 윤리·준법경영 체계</em>를 갖추고 있습니다.</p>
+          <div class="iso-marks" aria-label="ISO 37001·37301 인증 마크">
+            <img src="https://image.edaymall.com/images/mail/news/dcf/dcf2022/html/img/R&D/iso37001.jpg" width="738" height="171" loading="lazy" alt="KMR ISO 37001·37301 인증 및 KAB 인정 마크">
+          </div>
+        </div>
+        <figure class="iso-production">
+          <video class="iso-production-video" muted loop playsinline controls preload="none" poster="https://image.edaymall.com/images/mail/news/dcf/dcf2022/html/img/R&D/iso37001_37301/trust-wireframe-v2-poster.jpg" aria-label="악수와 베지밀 병 라인 드로잉, 디지털 업무와 글로벌 신뢰를 표현한 애니메이션">
+            <source src="https://image.edaymall.com/images/mail/news/dcf/dcf2022/html/img/R&D/iso37001_37301/trust-wireframe-vegemil.mp4" type="video/mp4">
+            <a href="https://image.edaymall.com/images/mail/news/dcf/dcf2022/html/img/R&D/iso37001_37301/trust-wireframe-vegemil.mp4">윤리·준법경영 라인 애니메이션 보기</a>
+          </video>
+          <button class="iso-video-toggle" type="button" aria-pressed="false" hidden>영상 재생</button>
+          <figcaption><span>INTEGRITY IN EVERY PROCESS</span><strong>모든 과정에 원칙을 담습니다.</strong></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="iso-section iso-operation" aria-labelledby="iso-operation-title">
+      <div class="iso-container">
+        <div class="iso-operation-heading">
+          <div><p class="iso-eyebrow">HOW WE OPERATE</p><h2 id="iso-operation-title">윤리·준법경영 운영 체계</h2></div>
+          <p>리스크 평가부터 경영검토까지,<br>계획–실행–점검–개선의 순환 구조로<br class="iso-desktop-break"> 경영시스템을 운영합니다.</p>
+        </div>
+        <ol class="iso-process">
+          <li>
+            <div class="iso-process-top"><span>STEP 01</span><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="14" cy="14" r="8"/><path d="m20 20 7 7M10 14h8M14 10v8"/></svg></div>
+            <h3>리스크 평가</h3>
+            <p>부서별 업무에서 발생할 수 있는 부패·규범준수 리스크를 정기적으로 식별하고 평가합니다.</p>
+          </li>
+          <li>
+            <div class="iso-process-top"><span>STEP 02</span><svg viewBox="0 0 32 32" aria-hidden="true"><path d="m16 3 11 4v8c0 6-4.5 11-11 14C9.5 26 5 21 5 15V7z"/><path d="m11 15 4 4 7-8"/></svg></div>
+            <h3>예방·통제</h3>
+            <p>임직원 윤리경영 매뉴얼과 규범준수 의무 등록대장을 바탕으로 업무 기준을 정하고, 교육을 통해 실천을 지원합니다.</p>
+          </li>
+          <li>
+            <div class="iso-process-top"><span>STEP 03</span><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="5" width="24" height="18" rx="2"/><path d="m9 18 5-5 4 3 5-6M11 29h10M16 23v6"/></svg></div>
+            <h3>모니터링</h3>
+            <p>부서별 상시 모니터링과 정기 점검으로 운영 현황을 확인하고 개선이 필요한 사항을 찾아냅니다.</p>
+          </li>
+          <li>
+            <div class="iso-process-top"><span>STEP 04</span><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M27 14A11 11 0 1 0 24 24M27 5v9h-9"/></svg></div>
+            <h3>경영검토·개선</h3>
+            <p>최고경영자가 경영시스템의 운영 성과를 검토하고, 그 결과를 바탕으로 지속적으로 개선합니다.</p>
+          </li>
+        </ol>
+        <div class="iso-partner"><h3>협력사와 함께하는 윤리경영</h3><p>거래 협력사로부터 「윤리경영 동참 서약서」를 받아,<br class="iso-desktop-break"> 공정하고 투명한 거래 문화를 함께 만들어 가고 있습니다.</p></div>
+      </div>
+    </section>
+
+    <section class="iso-section iso-certificates" id="iso-certificates" aria-labelledby="iso-certificates-title">
+      <div class="iso-container">
+        <div class="iso-section-heading"><p class="iso-eyebrow">CERTIFIED TRUST</p><h2 id="iso-certificates-title">국제적으로 인증된<br>윤리·준법경영시스템</h2><p class="iso-section-intro">ISO 37001 · 37301 통합 인증 완료</p></div>
+        <div class="iso-certificate-layout">
+          <div class="iso-certificate-information">
+            <p class="iso-certified-date"><span>최초 인증일</span><strong><time datetime="2026-10-30">2026. 10. 30</time></strong></p>
+            <dl class="iso-information">
+              <div><dt>적용표준</dt><dd>ISO 37001:2025<br>KS A ISO 37301:2021 / ISO 37301:2021</dd></div>
+              <div><dt>인증기관</dt><dd>㈜한국경영인증원(KMR)</dd></div>
+              <div><dt>인정기관</dt><dd>한국인정평가원(KAB)</dd></div>
+              <div><dt>인증범위</dt><dd>비알콜성 음료의 생산, 판매 및<br class="iso-desktop-break"> 제과점, 레스토랑의 운영</dd></div>
+              <div><dt>인증사업장</dt><dd>본사(서울 중구), 청주공장(충북 청주시)</dd></div>
+              <div><dt>유효기간</dt><dd><time datetime="2026-10-30">2026. 10. 30</time> ~ <time datetime="2029-10-29">2029. 10. 29</time></dd></div>
+            </dl>
+          </div>
+          <div class="iso-certificate-gallery">
+            <div class="iso-gallery-heading"><h3>부패방지·규범준수경영시스템 인증서</h3><p>이미지를 선택하면 인증서와 부속서를 크게 볼 수 있습니다.</p></div>
+            <div class="iso-certificate-pair">
+              <a class="iso-certificate-link" href="https://image.edaymall.com/images/mail/news/dcf/dcf2022/html/img/R&D/iso37001_37301/iso37001-certificate-1.jpg" data-certificate="37001" aria-label="ISO 37001 인증서 및 부속서 크게 보기">
+                <span class="iso-certificate-paper"><img src="https://image.edaymall.com/images/mail/news/dcf/dcf2022/html/img/R&D/iso37001_37301/iso37001-certificate-1.jpg" width="1600" height="2081" loading="lazy" alt="ISO 37001:2025 부패방지경영시스템 국문 인증서"><span class="iso-certificate-enlarge">크게 보기 <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6M7 10h6M10 7v6"/></svg></span></span>
+                <strong>ISO 37001:2025</strong><span>부패방지경영시스템 인증서</span>
+              </a>
+              <a class="iso-certificate-link" href="https://image.edaymall.com/images/mail/news/dcf/dcf2022/html/img/R&D/iso37001_37301/iso37301-certificate-1.jpg" data-certificate="37301" aria-label="ISO 37301 인증서 및 부속서 크게 보기">
+                <span class="iso-certificate-paper"><img src="https://image.edaymall.com/images/mail/news/dcf/dcf2022/html/img/R&D/iso37001_37301/iso37301-certificate-1.jpg" width="1600" height="2081" loading="lazy" alt="ISO 37301:2021 규범준수경영시스템 국문 인증서"><span class="iso-certificate-enlarge">크게 보기 <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6M7 10h6M10 7v6"/></svg></span></span>
+                <strong>ISO 37301:2021</strong><span>규범준수경영시스템 인증서</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <aside class="iso-report" aria-labelledby="iso-report-title">
+      <div class="iso-container iso-report-inner">
+        <h2 id="iso-report-title">우리는 이러한 규범을 기반으로,<br>모든 이해관계자에게 <em>신뢰받는 기업</em>으로 자리매김하고,<br><em>지속 가능한 미래</em>를 만들어 나가겠습니다.</h2>
+        <a class="iso-report-button" href="https://www.redwhistle.org/report/report.asp?RType=1&amp;organ=8379" target="_blank" rel="noopener noreferrer">익명제보센터<span class="iso-sr-only"> (새 창)</span></a>
+      </div>
+    </aside>
+
+    <dialog class="iso-lightbox" id="iso-lightbox" aria-labelledby="iso-dialog-title">
+      <div class="iso-dialog-heading"><h2 id="iso-dialog-title">인증서 크게 보기</h2><button type="button" class="iso-dialog-close" aria-label="인증서 닫기" autofocus>닫기 <span aria-hidden="true">×</span></button></div>
+      <div class="iso-dialog-documents" role="group" aria-label="인증서 문서 선택"><button type="button" data-page="0" aria-pressed="true">국문</button><button type="button" data-page="1" aria-pressed="false">국문 부속서</button><button type="button" data-page="2" aria-pressed="false">English</button><button type="button" data-page="3" aria-pressed="false">Appendix</button></div>
+      <div class="iso-dialog-scroll"><img id="iso-dialog-image" alt=""></div>
+      <div class="iso-dialog-footer"><button type="button" data-direction="-1">이전 문서</button><p id="iso-dialog-caption" aria-live="polite"></p><button type="button" data-direction="1">다음 문서</button></div>
+    </dialog>
+  </main>
+<!-- ================================ 
+		// Content
+================================ -->
+<!-- ================================ Footer ================================ -->
+<footer th:replace="fragments/mainFooter :: footerFragment"></footer>
+<!-- ================================ // Footer ================================ -->
+<script src="/common/js/iso37001.js?ver=1.0"></script>
+</body>
+</html>

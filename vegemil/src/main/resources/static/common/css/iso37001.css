@@ -1,0 +1,278 @@
+@charset "utf-8";
+
+/* ISO 37001 · 37301 / 페이지 전용. 기존 공통 CSS 다음에 로드합니다. */
+.iso-page { margin: 0; background: #fff; }
+.iso-cert {
+  --iso-ink: #172840;
+  --iso-muted: #596777;
+  --iso-line: #dce3e9;
+  --iso-navy: #112a46;
+  --iso-accent: #b66c24;
+  color: var(--iso-ink);
+  font-family: 'Noto Sans KR', 'Malgun Gothic', sans-serif;
+  font-size: 16px;
+  line-height: 1.75;
+  letter-spacing: -.035em;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+  padding-top: 90px;
+  -webkit-font-smoothing: antialiased;
+}
+.iso-cert * { box-sizing: border-box; }
+.iso-cert :is(h1, h2, h3, p, ul, ol, dl, dd, figure) { margin: 0; padding: 0; }
+.iso-cert :is(ul, ol) { list-style: none; }
+.iso-cert article { margin: 0; max-width: none; box-shadow: none; color: inherit; font-family: inherit; font-style: normal; }
+.iso-cert :is(a, button) { font: inherit; letter-spacing: inherit; }
+.iso-cert a { color: inherit; text-decoration: none; }
+.iso-cert button { cursor: pointer; }
+.iso-cert :is(a, button):focus-visible { outline: 3px solid #ce853f; outline-offset: 5px; }
+.iso-cert img { display: block; max-width: 100%; height: auto; }
+.iso-cert strong { font-weight: 700; }
+.iso-cert em { font-style: normal; font-weight: 600; color: var(--iso-accent); }
+.iso-cert .iso-container { width: min(1280px, calc(100% - 96px)); margin-inline: auto; }
+.iso-cert .iso-eyebrow { font-family: 'Poppins', Arial, sans-serif; font-size: 13px; font-weight: 600; line-height: 1.6; letter-spacing: .16em; color: var(--iso-accent); }
+.iso-cert .iso-section { padding-block: 112px; }
+.iso-cert h2 { font-size: clamp(30px, 3vw, 40px); font-weight: 700; line-height: 1.45; letter-spacing: -.055em; }
+.iso-cert .iso-section-heading .iso-eyebrow { margin-bottom: 14px; }
+.iso-cert .iso-section-intro { margin-top: 18px; color: var(--iso-muted); font-size: 18px; }
+.iso-cert .iso-sr-only { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* Hero: 업무 회의·문서 검토 사진 배너 */
+.iso-cert .iso-hero { position: relative; isolation: isolate; overflow: hidden; background: #112a46 url('https://image.edaymall.com/images/mail/news/dcf/dcf2022/html/img/R&D/subTopISO37001.jpg') center / cover no-repeat; color: #fff; }
+.iso-cert .iso-hero::before { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, #071b33d9 0%, #071b3399 46%, #071b3333 100%); pointer-events: none; }
+.iso-cert .iso-hero-inner { min-height: 440px; display: flex; align-items: center; position: relative; z-index: 1; }
+.iso-cert .iso-hero-copy { padding-block: 65px; z-index: 1; }
+.iso-cert .iso-hero .iso-eyebrow { color: #c7d4df; font-size: 12px; letter-spacing: .16em; }
+.iso-cert .iso-hero .iso-eyebrow span { margin-inline: 13px; color: #8ca2b6; }
+.iso-cert .iso-hero h1 { font-family: 'Poppins', 'Noto Sans KR', 'Malgun Gothic', sans-serif; font-size: clamp(34px, 3.7vw, 54px); font-weight: 600; line-height: 1.4; letter-spacing: -.045em; margin-top: 20px; white-space: nowrap; color: #fff; }
+.iso-cert .iso-hero h1 span { font-size: .67em; margin-left: 5px; font-weight: 500; }
+.iso-cert .iso-hero-message { margin-top: 26px; font-size: 26px; line-height: 1.6; font-weight: 400; letter-spacing: -.045em; }
+.iso-cert .iso-hero-description { margin-top: 17px; font-size: 15px; color: #d8e3ed; }
+
+/* 인증 탭은 기존 style.css의 subMenu / submenuUL 스타일과 반응형 규칙을 사용합니다. */
+.iso-cert .iso-site-tabs { color: #222; font-size: 15px; line-height: 1.5; letter-spacing: -.025em; }
+.iso-cert .iso-site-tabs .subMenu { margin-bottom: 0; }
+.iso-cert .subMenu p img { display: inline; vertical-align: middle; }
+.iso-cert #iso-overview { scroll-margin-top: 36px; }
+
+/* 두 표준과 통합 경영시스템 */
+.iso-cert .iso-standards { margin-top: 48px; display: grid; grid-template-columns: 1fr 1fr; position: relative; border: 1px solid var(--iso-line); border-radius: 14px; overflow: hidden; }
+.iso-cert .iso-standard { padding: 42px 48px 45px; background: #f7f9fc; }
+.iso-cert .iso-standard + .iso-standard, .iso-cert .iso-standard-compliance { border-left: 1px solid var(--iso-line); background: #fff; }
+.iso-cert .iso-standard-code { font-family: 'Poppins', Arial, sans-serif; font-size: clamp(44px, 4.6vw, 64px); line-height: 1.2; letter-spacing: -.06em; color: #28587e; font-weight: 500; }
+.iso-cert .iso-standard-code strong { font-weight: 600; }
+.iso-cert .iso-standard h3 { margin-top: 19px; font-size: 26px; line-height: 1.5; font-weight: 700; letter-spacing: -.05em; }
+.iso-cert .iso-standard-english { margin-top: 7px; font-family: Arial, sans-serif; font-size: 14px; color: #738091; letter-spacing: 0; }
+.iso-cert .iso-standard-description { max-width: 470px; min-height: 96px; margin-top: 26px; color: var(--iso-muted); line-height: 1.9; font-size: 17px; }
+.iso-cert .iso-keywords { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 24px; }
+.iso-cert .iso-keywords li { border: 1px solid #dbe4ec; padding: 5px 12px; border-radius: 4px; background: #fff; color: #4d6175; font-size: 13px; line-height: 1.7; letter-spacing: -.035em; }
+.iso-cert .iso-standard-compliance .iso-keywords li { border-color: #dae5e1; color: #4a655e; }
+.iso-cert .iso-plus { position: absolute; top: 48%; left: 50%; transform: translate(-50%, -50%); display: grid; place-items: center; width: 42px; height: 42px; border: 1px solid var(--iso-line); border-radius: 50%; background: #fff; color: #8997a4; font-size: 25px; font-weight: 300; }
+.iso-cert .iso-integrated { display: grid; grid-template-columns: 240px 1fr; align-items: center; gap: 38px; margin-top: 24px; padding: 30px 42px; border-radius: 10px; background: #17344f; color: #dae4ee; font-size: 18px; line-height: 1.8; }
+.iso-cert .iso-integrated .iso-integrated-label { border-right: 1px solid #69809666; color: #b5cadd; font-family: Arial, sans-serif; font-size: 12px; letter-spacing: .1em; line-height: 1.8; }
+.iso-cert .iso-integrated strong { color: #fff; }
+
+/* 인증 획득 선언 */
+.iso-cert .iso-commitment { padding-top: 6px; }
+.iso-cert .iso-commitment-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }
+.iso-cert .iso-commitment-grid > * { min-width: 0; }
+.iso-cert .iso-commitment .iso-eyebrow { margin-bottom: 15px; }
+.iso-cert .iso-commitment-description { margin-top: 28px; font-size: 18px; line-height: 1.95; color: var(--iso-muted); }
+.iso-cert .iso-commitment-description > strong { font-weight: 500; color: var(--iso-ink); }
+.iso-cert .iso-marks { margin-top: 32px; }
+.iso-cert .iso-marks img { width: 100%; max-width: 520px; }
+.iso-cert .iso-production { min-height: 480px; height: 100%; border-radius: 14px; overflow: hidden; position: relative; background: #1c3042; }
+.iso-cert .iso-production > :is(img, video) { position: absolute; width: 100%; height: 100%; object-fit: cover; object-position: 51% center; }
+.iso-cert .iso-production::after { content: ''; position: absolute; inset: 0; background: linear-gradient(0deg, #081c35dc, transparent 65%); pointer-events: none; }
+.iso-cert .iso-production figcaption { position: absolute; z-index: 1; left: 36px; bottom: 32px; right: 28px; color: #fff; pointer-events: none; }
+.iso-cert .iso-video-toggle { position: absolute; z-index: 2; top: 18px; right: 18px; padding: 8px 13px; border: 1px solid #ffffff66; border-radius: 4px; background: #102a46cc; color: #fff; font-size: 14px; line-height: 1.5; }
+.iso-cert .iso-video-toggle[hidden] { display: none; }
+.iso-cert .iso-production figcaption > span { display: block; font-family: Arial, sans-serif; letter-spacing: .12em; font-size: 10px; color: #d4e0eb; }
+.iso-cert .iso-production figcaption > strong { display: block; margin-top: 10px; font-size: 25px; font-weight: 500; }
+
+/* 계획-실행-점검-개선 */
+.iso-cert .iso-operation { background: #f3f6f9; }
+.iso-cert .iso-operation-heading { display: flex; justify-content: space-between; gap: 40px; align-items: flex-end; }
+.iso-cert .iso-operation-heading .iso-eyebrow { margin-bottom: 14px; }
+.iso-cert .iso-operation-heading > p { color: var(--iso-muted); font-size: 16px; line-height: 1.8; }
+.iso-cert .iso-process { display: grid; grid-template-columns: repeat(4, 1fr); border: 1px solid #e0e6eb; border-radius: 12px; margin-top: 44px; background: #fff; overflow: hidden; }
+.iso-cert .iso-process > li { padding: 32px 28px 35px; }
+.iso-cert .iso-process > li + li { border-left: 1px solid #e7ecf0; }
+.iso-cert .iso-process-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 27px; }
+.iso-cert .iso-process-top > span { font-family: 'Poppins', Arial, sans-serif; font-size: 12px; font-weight: 500; letter-spacing: .05em; color: #956331; }
+.iso-cert .iso-process-top svg { width: 35px; height: 35px; fill: none; stroke: #2a587c; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+.iso-cert .iso-process h3 { font-size: 23px; line-height: 1.6; font-weight: 700; }
+.iso-cert .iso-process li > p { font-size: 16px; margin-top: 14px; color: var(--iso-muted); line-height: 1.9; }
+.iso-cert .iso-partner { display: grid; grid-template-columns: 260px 1fr; align-items: center; gap: 30px; margin-top: 24px; padding: 25px 32px; border-left: 3px solid #bc8754; background: #eaf0f5; border-radius: 0 6px 6px 0; }
+.iso-cert .iso-partner h3 { font-size: 18px; line-height: 1.6; font-weight: 700; }
+.iso-cert .iso-partner p { color: #536577; font-size: 16px; line-height: 1.8; }
+
+/* 인증서 정보 및 문서 보기 */
+.iso-cert .iso-certificate-layout { display: grid; grid-template-columns: 5fr 7fr; gap: 72px; margin-top: 48px; }
+.iso-cert .iso-certified-date { padding: 22px 0; border-top: 2px solid var(--iso-navy); border-bottom: 1px solid var(--iso-line); display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+.iso-cert .iso-certified-date > span { font-size: 15px; color: var(--iso-muted); }
+.iso-cert .iso-certified-date > strong { font-family: 'Poppins', Arial, sans-serif; font-size: 24px; font-weight: 500; letter-spacing: -.03em; }
+.iso-cert .iso-information > div { display: grid; grid-template-columns: 100px 1fr; gap: 10px; padding: 17px 0; border-bottom: 1px solid var(--iso-line); font-size: 14px; line-height: 1.85; }
+.iso-cert .iso-information dt { font-weight: 600; color: #31475e; }
+.iso-cert .iso-information dd { color: #5a6876; overflow-wrap: anywhere; }
+.iso-cert .iso-gallery-heading h3 { font-size: 21px; font-weight: 600; line-height: 1.7; }
+.iso-cert .iso-gallery-heading p { margin-top: 8px; font-size: 14px; color: #6c7785; }
+.iso-cert .iso-certificate-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; margin-top: 24px; }
+.iso-cert .iso-certificate-link { display: block; cursor: zoom-in; }
+.iso-cert .iso-certificate-paper { display: block; padding: 13px; background: #f2f4f7; border: 1px solid #e1e6ec; border-radius: 6px; position: relative; transition: border-color .2s, transform .2s; }
+.iso-cert .iso-certificate-paper > img { width: 100%; box-shadow: 0 3px 10px #263e5914; }
+.iso-cert .iso-certificate-enlarge { position: absolute; right: 13px; bottom: 13px; display: inline-flex; align-items: center; gap: 8px; background: #17344f; padding: 8px 12px; border-radius: 3px 0 0 0; color: #fff; font-size: 12px; line-height: 1.5; }
+.iso-cert .iso-certificate-enlarge svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 1.6; }
+.iso-cert .iso-certificate-link > strong { display: block; margin-top: 19px; font-family: 'Poppins', Arial, sans-serif; font-size: 17px; font-weight: 600; letter-spacing: -.025em; }
+.iso-cert .iso-certificate-link > span:last-child { display: block; font-size: 14px; margin-top: 3px; color: #68778b; }
+.iso-cert .iso-certificate-link:hover .iso-certificate-paper { transform: translateY(-5px); border-color: #6c8fa9; }
+
+/* 윤리경영 약속 및 익명제보센터 */
+.iso-cert .iso-report { padding: 88px 0; background: linear-gradient(120deg, #112a46, #1c3b57); color: #fff; }
+.iso-cert .iso-report-inner { display: flex; flex-direction: column; align-items: center; gap: 36px; text-align: center; }
+.iso-cert .iso-report h2 { font-size: clamp(26px, 2.4vw, 36px); font-weight: 500; line-height: 1.75; color: #fff; }
+.iso-cert .iso-report h2 em { color: #dfac73; border-bottom: 1px solid #dfac7380; padding-bottom: 3px; }
+.iso-cert .iso-report-button { display: inline-flex; justify-content: center; align-items: center; gap: 20px; min-width: 240px; min-height: 58px; padding: 14px 30px; background: #dfac73; color: #182e44; border-radius: 5px; font-size: 16px; font-weight: 700; white-space: nowrap; transition: background .2s; }
+.iso-cert .iso-report-button::after { content: ''; width: 7px; height: 7px; border-top: 1.5px solid currentColor; border-right: 1.5px solid currentColor; transform: rotate(45deg); }
+.iso-cert .iso-report-button:hover { background: #f0c490; color: #182e44; }
+
+/* 네이티브 dialog: 포커스 유지, Escape 닫기, 배경 비활성화 */
+.iso-cert .iso-lightbox { padding: 0; margin: auto; border: 0; border-radius: 10px; width: min(1020px, calc(100% - 40px)); max-width: none; max-height: calc(100dvh - 40px); color: var(--iso-ink); background: #fff; overflow: hidden; box-shadow: 0 20px 100px #0014294d; }
+.iso-cert .iso-lightbox:not([open]) { display: none; }
+.iso-cert .iso-lightbox[open] { display: flex; flex-direction: column; height: calc(100dvh - 40px); }
+.iso-cert .iso-lightbox::backdrop { background: #07182ad9; }
+.iso-page:has(.iso-lightbox[open]) { overflow: hidden; }
+.iso-cert .iso-dialog-heading { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 16px 24px; flex-shrink: 0; }
+.iso-cert .iso-dialog-heading h2 { font-size: 19px; letter-spacing: -.025em; }
+.iso-cert .iso-dialog-close { padding: 9px 10px; color: #526377; background: #f0f3f6; font-size: 14px; border-radius: 4px; border: 0; }
+.iso-cert .iso-dialog-close span { margin-left: 9px; font-family: Arial, sans-serif; font-size: 20px; vertical-align: -1px; }
+.iso-cert .iso-dialog-documents { display: flex; flex-shrink: 0; gap: 4px; padding: 0 24px 16px; border-bottom: 1px solid var(--iso-line); }
+.iso-cert .iso-dialog-documents button { padding: 8px 15px; border: 1px solid #e2e8ee; border-radius: 4px; background: #fff; color: #526377; font-size: 14px; line-height: 1.5; }
+.iso-cert .iso-dialog-documents button[aria-pressed="true"] { background: var(--iso-navy); color: #fff; border-color: var(--iso-navy); }
+.iso-cert .iso-dialog-scroll { flex: 1; overflow: auto; min-height: 0; overscroll-behavior: contain; background: #e9eef3; padding: 24px; }
+.iso-cert .iso-dialog-scroll img { width: 100%; margin: auto; background: #fff; }
+.iso-cert .iso-dialog-footer { flex-shrink: 0; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 20px; border-top: 1px solid var(--iso-line); }
+.iso-cert .iso-dialog-footer p { font-size: 13px; text-align: center; color: #4d5e70; }
+.iso-cert .iso-dialog-footer button { padding: 9px 12px; border: 1px solid #d7e0e9; background: #fff; border-radius: 4px; font-size: 13px; color: #314d67; white-space: nowrap; }
+
+@media (max-width: 1200px) {
+  .iso-cert .iso-container { width: calc(100% - 64px); }
+  .iso-cert .iso-standard { padding-inline: 34px; }
+  .iso-cert .iso-standard-description { min-height: 128px; }
+  .iso-cert .iso-commitment-grid { gap: 44px; }
+  .iso-cert .iso-process > li { padding-inline: 23px; }
+  .iso-cert .iso-process h3 { font-size: 21px; }
+  .iso-cert .iso-certificate-layout { gap: 44px; }
+  .iso-cert .iso-certificate-pair { gap: 20px; }
+}
+@media (max-width: 960px) {
+  .iso-cert .iso-hero h1 { font-size: 38px; }
+  .iso-cert .iso-integrated { grid-template-columns: 200px 1fr; gap: 24px; padding-inline: 30px; font-size: 16px; }
+  .iso-cert .iso-commitment-grid { grid-template-columns: 1.1fr 1fr; gap: 32px; }
+  .iso-cert .iso-commitment h2 { font-size: 31px; }
+  .iso-cert .iso-commitment-description { font-size: 16px; }
+  .iso-cert .iso-production { min-height: 460px; }
+  .iso-cert .iso-production figcaption { left: 24px; }
+  .iso-cert .iso-production figcaption > strong { font-size: 21px; }
+  .iso-cert .iso-process { grid-template-columns: repeat(2, 1fr); }
+  .iso-cert .iso-process > li { padding: 30px; }
+  .iso-cert .iso-process > li:nth-child(3) { border-left: 0; }
+  .iso-cert .iso-process > li:nth-child(n+3) { border-top: 1px solid #e7ecf0; }
+  .iso-cert .iso-partner { grid-template-columns: 220px 1fr; gap: 20px; }
+  .iso-cert .iso-certificate-layout { grid-template-columns: 1fr; gap: 44px; }
+  .iso-cert .iso-certificate-information { max-width: none; }
+  .iso-cert .iso-information > div { grid-template-columns: 140px 1fr; }
+  .iso-cert .iso-certificate-pair { gap: 30px; }
+  .iso-cert .iso-certificate-paper { padding: 22px; }
+}
+@media (max-width: 992px) {
+  .iso-cert { padding-top: 0; } /* 모바일 공통 헤더는 본문 위 공간을 차지하므로 여백 불필요 */
+}
+@media (max-width: 680px) {
+  .iso-cert .iso-container { width: calc(100% - 40px); }
+  .iso-cert .iso-section { padding-block: 72px; }
+  .iso-cert .iso-eyebrow { font-size: 11px; letter-spacing: .12em; }
+  .iso-cert h2 { font-size: 28px; line-height: 1.5; }
+  .iso-cert .iso-section-intro { font-size: 16px; margin-top: 14px; }
+  .iso-cert .iso-hero { background-position: 58% center; }
+  .iso-cert .iso-hero::before { background: linear-gradient(90deg, #071b33d9, #071b3399); }
+  .iso-cert .iso-hero-inner { min-height: auto; display: block; }
+  .iso-cert .iso-hero-copy { padding-block: 48px 32px; }
+  .iso-cert .iso-hero .iso-eyebrow { font-size: 10px; letter-spacing: .09em; }
+  .iso-cert .iso-hero h1 { font-size: clamp(27px, 6.5vw, 40px); white-space: normal; margin-top: 20px; }
+  .iso-cert .iso-hero h1 span { display: inline; }
+  .iso-cert .iso-hero-message { font-size: 23px; margin-top: 22px; }
+  .iso-cert .iso-hero-description { font-size: 14px; max-width: 280px; margin-top: 18px; }
+  .iso-cert .iso-standards { grid-template-columns: 1fr; margin-top: 32px; }
+  .iso-cert .iso-standard { padding: 32px 26px 35px; }
+  .iso-cert .iso-standard-compliance { border-left: 0; border-top: 1px solid var(--iso-line); }
+  .iso-cert .iso-standard-code { font-size: clamp(44px, 13.33vw, 52px); }
+  .iso-cert .iso-standard h3 { font-size: 25px; margin-top: 15px; }
+  .iso-cert .iso-standard-english { font-size: 13px; }
+  .iso-cert .iso-standard-description { min-height: 0; font-size: 16px; margin-top: 22px; }
+  .iso-cert .iso-keywords { margin-top: 21px; }
+  .iso-cert .iso-keywords li { font-size: 12px; padding: 5px 10px; }
+  .iso-cert .iso-plus { display: none; }
+  .iso-cert .iso-integrated { grid-template-columns: 1fr; gap: 16px; padding: 26px; margin-top: 18px; font-size: 16px; }
+  .iso-cert .iso-integrated .iso-integrated-label { border: 0; font-size: 11px; }
+  .iso-cert .iso-integrated-label br { display: none; }
+  .iso-cert .iso-desktop-break { display: none; }
+  .iso-cert .iso-commitment { padding-top: 0; }
+  .iso-cert .iso-commitment-grid { grid-template-columns: 1fr; gap: 36px; }
+  .iso-cert .iso-commitment h2 { font-size: 29px; }
+  .iso-cert .iso-commitment-description { margin-top: 23px; }
+  .iso-cert .iso-marks { margin-top: 25px; }
+  .iso-cert .iso-production { min-height: 340px; }
+  .iso-cert .iso-production figcaption { left: 26px; bottom: 24px; }
+  .iso-cert .iso-operation-heading { display: block; }
+  .iso-cert .iso-operation-heading > p { margin-top: 20px; }
+  .iso-cert .iso-process { grid-template-columns: 1fr; margin-top: 28px; }
+  .iso-cert .iso-process > li { padding: 26px; }
+  .iso-cert .iso-process > li + li { border-left: 0; border-top: 1px solid #e7ecf0; }
+  .iso-cert .iso-process-top { margin-bottom: 14px; }
+  .iso-cert .iso-process h3 { font-size: 22px; }
+  .iso-cert .iso-process li > p { margin-top: 9px; }
+  .iso-cert .iso-partner { grid-template-columns: 1fr; gap: 11px; padding: 23px; margin-top: 20px; }
+  .iso-cert .iso-partner h3 { font-size: 18px; }
+  .iso-cert .iso-partner p { font-size: 15px; }
+  .iso-cert .iso-certificate-layout { margin-top: 32px; gap: 36px; }
+  .iso-cert .iso-certified-date > strong { font-size: 22px; }
+  .iso-cert .iso-information > div { grid-template-columns: 82px 1fr; font-size: 14px; padding-block: 15px; }
+  .iso-cert .iso-gallery-heading h3 { font-size: 18px; }
+  .iso-cert .iso-gallery-heading p { font-size: 13px; }
+  .iso-cert .iso-certificate-pair { gap: 15px; margin-top: 20px; }
+  .iso-cert .iso-certificate-paper { padding: 7px; }
+  .iso-cert .iso-certificate-enlarge { right: 7px; bottom: 7px; padding: 6px 8px; font-size: 11px; gap: 5px; }
+  .iso-cert .iso-certificate-enlarge svg { width: 14px; height: 14px; }
+  .iso-cert .iso-certificate-link > strong { font-size: 14px; margin-top: 13px; }
+  .iso-cert .iso-certificate-link > span:last-child { font-size: 12px; }
+  .iso-cert .iso-report { padding-block: 56px; }
+  .iso-cert .iso-report-inner { gap: 28px; }
+  .iso-cert .iso-report h2 { font-size: 24px; }
+  .iso-cert .iso-report-button { min-height: 52px; padding: 13px 24px; font-size: 15px; }
+  .iso-cert .iso-lightbox { width: calc(100% - 16px); max-height: calc(100dvh - 16px); border-radius: 6px; }
+  .iso-cert .iso-lightbox[open] { height: calc(100dvh - 16px); }
+  .iso-cert .iso-dialog-heading { padding: 12px; }
+  .iso-cert .iso-dialog-heading h2 { font-size: 16px; }
+  .iso-cert .iso-dialog-documents { padding: 0 12px 12px; gap: 5px; flex-wrap: wrap; }
+  .iso-cert .iso-dialog-documents button { padding: 8px 10px; font-size: 12px; }
+  .iso-cert .iso-dialog-scroll { padding: 10px; }
+  .iso-cert .iso-dialog-footer { padding: 10px; gap: 6px; flex-wrap: wrap; }
+  .iso-cert .iso-dialog-footer p { flex-basis: 100%; order: -1; font-size: 12px; }
+  .iso-cert .iso-dialog-footer button { font-size: 12px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .iso-cert *, .iso-cert *::before, .iso-cert *::after { transition: none !important; scroll-behavior: auto !important; }
+}
+@media print {
+  .iso-cert .iso-site-tabs, .iso-cert .iso-report, .iso-cert .iso-lightbox, .iso-cert .iso-hero::before { display: none !important; }
+  .iso-cert { padding-top: 0; color: #111; }
+  .iso-cert .iso-container { width: 100%; }
+  .iso-cert .iso-section { padding-block: 24px; break-inside: avoid; }
+  .iso-cert .iso-hero { background: #fff; color: #111; }
+  .iso-cert .iso-hero h1, .iso-cert .iso-hero-description, .iso-cert .iso-hero .iso-eyebrow { color: #111; }
+  .iso-cert .iso-hero-inner { min-height: 0; }
+  .iso-cert .iso-hero-copy { padding-block: 20px; }
+  .iso-cert .iso-commitment-grid { gap: 30px; }
+  .iso-cert .iso-production { min-height: 350px; }
+}
