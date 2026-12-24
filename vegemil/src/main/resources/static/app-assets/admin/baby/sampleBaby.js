@@ -344,6 +344,8 @@ var createTable = function() {
       			else if(full['sBefore']=='7')	return '롯데마트 문화센터';
       			else if(full['sBefore']=='9')	return 'K클래스 행사참여';
       			else if(full['sBefore']=='10')	return '영유아식 인스타그램';
+      			else if(full['sBefore']=='11')	return '서울랜드';
+      			else if(full['sBefore']=='12')	return '대형마트 문화센터';
       			else	return '기타';
       		}
         },
