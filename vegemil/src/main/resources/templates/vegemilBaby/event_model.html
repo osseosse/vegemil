@@ -101,6 +101,7 @@
 						$(".li_icoBG02").removeClass('current'); */					
 					});
 
+
                 </script>
                 <div class="container100 mt120">
                     <div class="row  pd0 mg0 ">
@@ -128,6 +129,7 @@
 								});
 								
 
+
                             </script>
                             <div class="tab_content_brand ">
                                 <dl id="con01">
@@ -146,6 +148,7 @@
                                                         alt="후기 이벤트 참여하기"/></a></div>
                                                 <ul class="model_txt">
                                                     <li>* 주의사항</li>
+                                                    <!-- 1021 -->
                                                     <li>
                                                         <p>- 상품권은 이마트 상품권으로 발송되오며, 이와 관련하여 임의변경 요청은 불가합니다.<br> (단, 자사 내부
                                                             사정으로 인하여 변경될 수 있습니다.)</p>
@@ -158,6 +161,7 @@
                                                             됩니다.</p>
                                                         <p>- 관련 문의사항이 있으신 경우 hsy5089@vegemil.co.kr 로 연락주세요.</p>
                                                     </li>
+                                                    <!-- //1021 -->
                                                 </ul>
                                             </div>
                                         </div>
@@ -325,7 +329,7 @@
 		    <li  class="md${model.ROWNUM}" id="md${model.ROWNUM}" >
 		    <div class="model_month">
 		    <p class="model_box${model.cRank}"
-		    style="background: url(${imgSrc}); background-position:center;-webkit-background-size: cover; background-size: cover;">
+		    style="background: url('${imgSrc.replace(/'/g, '%27').replace(/"/g, '%22')}'); background-position:center;-webkit-background-size: cover; background-size: cover;">
 			</p>											
 				<p class="f17_4 mt50" >${model.cHonor}</p>
 				<p class="f26_4" >*${model.cName}님</p>
@@ -447,6 +451,7 @@
 			}
 		};w.__beusablerumclient__.load(a);
 	})(window, document, '//rum.beusable.net/script/b161207e112311u833/2dbeafc7a5');
+
 
     </script>
     <!-- //뷰저블리 -->
