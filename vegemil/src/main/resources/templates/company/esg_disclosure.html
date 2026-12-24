@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="ko" xmlns:th="http://www.thymeleaf.org" xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout" xmlns:sec="http://www.thymeleaf.org/extras/spring-security">
+<title>정식품 ESG 정보 공개</title>
+<head th:replace="fragments/head :: headFragment"></head>
+<body>
+	<!-- ================================ Header ================================ -->
+	<header class="white" th:replace="fragments/mainHeader :: headerFragment"></header>
+	<!-- ================================ // Header ================================ -->
+	<!-- ================================ 
+		Content
+	================================ -->
+  <main id="content" class="esg-disclosure-page">
+    <div class="content100">
+      <div class="subTopEsgDisclosure h440 mt90h">
+        <div class="centerH">
+          <h1 class="f45 fw600 black" id="ems-disclosure-heading"><span class="esg-disclosure-accent">ESG</span> 정보 공개</h1>
+        </div>
+      </div>
+    </div>
+    <div class="ems-disclosure-area">
+      <section class="ems-disclosure" id="esg-disclosure" data-esg-domain="E" aria-labelledby="ems-disclosure-heading">
+        <div class="ems-disclosure__header">
+          <div class="ems-disclosure__inner">
+            <div class="ems-disclosure__tabs" role="tablist" aria-label="ESG 자료 영역">
+              <button type="button" class="ems-disclosure__tab" role="tab" id="esg-tab-E" data-esg-tab="E" aria-selected="true" tabindex="0" aria-controls="ems-disclosure-results">환경경영 (E)</button>
+              <button type="button" class="ems-disclosure__tab" role="tab" id="esg-tab-S" data-esg-tab="S" aria-selected="false" tabindex="-1" aria-controls="ems-disclosure-results">사회적 가치 (S)</button>
+              <button type="button" class="ems-disclosure__tab" role="tab" id="esg-tab-G" data-esg-tab="G" aria-selected="false" tabindex="-1" aria-controls="ems-disclosure-results">지배구조 (G)</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="ems-disclosure__content" id="ems-disclosure-results" role="tabpanel" aria-labelledby="esg-tab-E">
+          <div class="ems-disclosure__inner">
+            <h2 class="ems-disclosure__title" id="ems-disclosure-title"><span class="ems-disclosure__accent" id="ems-disclosure-domain">환경경영</span> 자료실</h2>
+            <form class="ems-disclosure__search" id="ems-disclosure-search" role="search" aria-label="ESG 자료 검색" hidden>
+              <label class="ems-disclosure__sr-only" for="ems-search-type">검색 항목</label>
+              <select id="ems-search-type" name="searchType">
+                <option value="title">제목</option>
+              </select>
+              <div class="ems-disclosure__search-field">
+                <label class="ems-disclosure__sr-only" for="ems-search-keyword">검색어</label>
+                <input type="search" id="ems-search-keyword" name="keyword" autocomplete="off">
+                <button type="submit" class="ems-disclosure__search-button" aria-label="검색">
+                  <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m15.5 15.5 5 5"></path></svg>
+                </button>
+              </div>
+            </form>
+
+            <p class="ems-disclosure__sr-only" id="ems-disclosure-status" role="status" aria-live="polite" aria-atomic="true"></p>
+            <div class="ems-disclosure__table-box">
+              <table class="ems-disclosure__table">
+                <caption class="ems-disclosure__sr-only" id="ems-disclosure-caption">ESG 자료 목록: 분류, 제목, 등록일, 다운로드</caption>
+                <colgroup>
+                  <col class="ems-disclosure__col-category"><col><col class="ems-disclosure__col-date"><col class="ems-disclosure__col-download">
+                </colgroup>
+                <thead><tr><th scope="col">분류</th><th scope="col">제목</th><th scope="col">등록일</th><th scope="col">다운</th></tr></thead>
+                <tbody id="ems-disclosure-rows">
+                  <tr data-esg-document="E01" data-esg-domain="E">
+                    <td class="ems-disclosure__category">성과</td>
+                    <td class="ems-disclosure__document-cell"><a class="ems-disclosure__document" href="https://image.edaymall.com/images/mail/news/dcf/dcf2022/html/files/esg/preview/E01.html?v=20261224-performance-ci-v1" target="_blank" rel="noopener" aria-label="온실가스 배출 실적 PDF 새 창 열기">온실가스 배출 실적</a></td>
+                    <td class="ems-disclosure__date"><time datetime="2026-12-23">2026-12-23</time></td>
+                    <td class="ems-disclosure__download-cell"><div class="ems-disclosure__downloads"><a class="ems-disclosure__download" href="https://image.edaymall.com/images/mail/news/dcf/dcf2022/html/files/esg/%EC%98%A8%EC%8B%A4%EA%B0%80%EC%8A%A4%20%EB%B0%B0%EC%B6%9C%20%EC%8B%A4%EC%A0%81.pdf?v=20261224-performance-ci-v1" download="온실가스 배출 실적.pdf" aria-label="온실가스 배출 실적 PDF 다운로드"><span class="ems-disclosure__download-text">다운</span><span class="ems-disclosure__download-arrow" aria-hidden="true"></span></a></div></td>
+                  </tr>
+                  <tr data-esg-document="E02" data-esg-domain="E">
+                    <td class="ems-disclosure__category">성과</td>
+                    <td class="ems-disclosure__document-cell"><a class="ems-disclosure__document" href="https://image.edaymall.com/images/mail/news/dcf/dcf2022/html/files/esg/preview/E02.html?v=20261224-performance-ci-v1" target="_blank" rel="noopener" aria-label="수질/대기오염물질 배출 실적 PDF 새 창 열기">수질/대기오염물질 배출 실적</a></td>
+                    <td class="ems-disclosure__date"><time datetime="2026-12-23">2026-12-23</time></td>
+                    <td class="ems-disclosure__download-cell"><div class="ems-disclosure__downloads"><a class="ems-disclosure__download" href="https://image.edaymall.com/images/mail/news/dcf/dcf2022/html/files/esg/%EC%88%98%EC%A7%88%C2%B7%EB%8C%80%EA%B8%B0%EC%98%A4%EC%97%BC%EB%AC%BC%EC%A7%88%20%EB%B0%B0%EC%B6%9C%20%EC%8B%A4%EC%A0%81.pdf?v=20261224-performance-ci-v1" download="수질·대기오염물질 배출 실적.pdf" aria-label="수질/대기오염물질 배출 실적 PDF 다운로드"><span class="ems-disclosure__download-text">다운</span><span class="ems-disclosure__download-arrow" aria-hidden="true"></span></a></div></td>
+                  </tr>
+                  <tr data-esg-document="E03" data-esg-domain="E">
+                    <td class="ems-disclosure__category">성과</td>
+                    <td class="ems-disclosure__document-cell"><a class="ems-disclosure__document" href="https://image.edaymall.com/images/mail/news/dcf/dcf2022/html/files/esg/preview/E03.html?v=20261224-performance-ci-v1" target="_blank" rel="noopener" aria-label="폐기물 발생 및 처리 실적 PDF 새 창 열기">폐기물 발생 및 처리 실적</a></td>
+                    <td class="ems-disclosure__date"><time datetime="2026-12-23">2026-12-23</time></td>
+                    <td class="ems-disclosure__download-cell"><div class="ems-disclosure__downloads"><a class="ems-disclosure__download" href="https://image.edaymall.com/images/mail/news/dcf/dcf2022/html/files/esg/%ED%8F%90%EA%B8%B0%EB%AC%BC%20%EB%B0%9C%EC%83%9D%20%EB%B0%8F%20%EC%B2%98%EB%A6%AC%20%EC%8B%A4%EC%A0%81.pdf?v=20261224-performance-ci-v1" download="폐기물 발생 및 처리 실적.pdf" aria-label="폐기물 발생 및 처리 실적 PDF 다운로드"><span class="ems-disclosure__download-text">다운</span><span class="ems-disclosure__download-arrow" aria-hidden="true"></span></a></div></td>
+                  </tr>
+                  <tr data-esg-document="E04" data-esg-domain="E">
+                    <td class="ems-disclosure__category">성과</td>
+                    <td class="ems-disclosure__document-cell"><a class="ems-disclosure__document" href="https://image.edaymall.com/images/mail/news/dcf/dcf2022/html/files/esg/preview/E04.html?v=20261224-performance-ci-v1" target="_blank" rel="noopener" aria-label="용수 사용 실적 PDF 새 창 열기">용수 사용 실적</a></td>
+                    <td class="ems-disclosure__date"><time datetime="2026-12-23">2026-12-23</time></td>
+                    <td class="ems-disclosure__download-cell"><div class="ems-disclosure__downloads"><a class="ems-disclosure__download" href="https://image.edaymall.com/images/mail/news/dcf/dcf2022/html/files/esg/%EC%9A%A9%EC%88%98%20%EC%82%AC%EC%9A%A9%20%EC%8B%A4%EC%A0%81.pdf?v=20261224-performance-ci-v1" download="용수 사용 실적.pdf" aria-label="용수 사용 실적 PDF 다운로드"><span class="ems-disclosure__download-text">다운</span><span class="ems-disclosure__download-arrow" aria-hidden="true"></span></a></div></td>
+                  </tr>
+                  <tr data-esg-document="E05" data-esg-domain="E">
+                    <td class="ems-disclosure__category">성과</td>
+                    <td class="ems-disclosure__document-cell"><a class="ems-disclosure__document" href="https://image.edaymall.com/images/mail/news/dcf/dcf2022/html/files/esg/preview/E05.html?v=20261224-performance-ci-v1" target="_blank" rel="noopener" aria-label="에너지 사용 실적 PDF 새 창 열기">에너지 사용 실적</a></td>
+                    <td class="ems-disclosure__date"><time datetime="2026-12-23">2026-12-23</time></td>
+                    <td class="ems-disclosure__download-cell"><div class="ems-disclosure__downloads"><a class="ems-disclosure__download" href="https://image.edaymall.com/images/mail/news/dcf/dcf2022/html/files/esg/%EC%97%90%EB%84%88%EC%A7%80%20%EC%82%AC%EC%9A%A9%20%EC%8B%A4%EC%A0%81.pdf?v=20261224-performance-ci-v1" download="에너지 사용 실적.pdf" aria-label="에너지 사용 실적 PDF 다운로드"><span class="ems-disclosure__download-text">다운</span><span class="ems-disclosure__download-arrow" aria-hidden="true"></span></a></div></td>
+                  </tr>
+                  <tr data-esg-document="E06" data-esg-domain="E">
+                    <td class="ems-disclosure__category">성과</td>
+                    <td class="ems-disclosure__document-cell"><a class="ems-disclosure__document" href="https://image.edaymall.com/images/mail/news/dcf/dcf2022/html/files/esg/preview/E06.html?v=20261224-performance-ci-v1" target="_blank" rel="noopener" aria-label="환경법규 위반사항 조치 및 중점관리 활동 PDF 새 창 열기">환경법규 위반사항 조치 및 중점관리 활동</a></td>
+                    <td class="ems-disclosure__date"><time datetime="2026-12-23">2026-12-23</time></td>
+                    <td class="ems-disclosure__download-cell"><div class="ems-disclosure__downloads"><a class="ems-disclosure__download" href="https://image.edaymall.com/images/mail/news/dcf/dcf2022/html/files/esg/%ED%99%98%EA%B2%BD%EB%B2%95%EA%B7%9C%20%EC%9C%84%EB%B0%98%EC%82%AC%ED%95%AD%20%EC%A1%B0%EC%B9%98%20%EB%B0%8F%20%EC%A4%91%EC%A0%90%EA%B4%80%EB%A6%AC%20%ED%99%9C%EB%8F%99.pdf?v=20261224-performance-ci-v1" download="환경법규 위반사항 조치 및 중점관리 활동.pdf" aria-label="환경법규 위반사항 조치 및 중점관리 활동 PDF 다운로드"><span class="ems-disclosure__download-text">다운</span><span class="ems-disclosure__download-arrow" aria-hidden="true"></span></a></div></td>
+                  </tr>
+                  <tr data-esg-document="E07" data-esg-domain="E">
+                    <td class="ems-disclosure__category">성과</td>
+                    <td class="ems-disclosure__document-cell"><a class="ems-disclosure__document" href="https://image.edaymall.com/images/mail/news/dcf/dcf2022/html/files/esg/preview/E07.html?v=20261224-performance-ci-v1" target="_blank" rel="noopener" aria-label="원·부자재 사용 실적 PDF 새 창 열기">원·부자재 사용 실적</a></td>
+                    <td class="ems-disclosure__date"><time datetime="2026-12-23">2026-12-23</time></td>
+                    <td class="ems-disclosure__download-cell"><div class="ems-disclosure__downloads"><a class="ems-disclosure__download" href="https://image.edaymall.com/images/mail/news/dcf/dcf2022/html/files/esg/%EC%9B%90%C2%B7%EB%B6%80%EC%9E%90%EC%9E%AC%20%EC%82%AC%EC%9A%A9%20%EC%8B%A4%EC%A0%81.pdf?v=20261224-performance-ci-v1" download="원·부자재 사용 실적.pdf" aria-label="원·부자재 사용 실적 PDF 다운로드"><span class="ems-disclosure__download-text">다운</span><span class="ems-disclosure__download-arrow" aria-hidden="true"></span></a></div></td>
+                  </tr>
+                  <tr data-esg-document="S01" data-esg-domain="S">
+                    <td class="ems-disclosure__category">성과</td>
+                    <td class="ems-disclosure__document-cell"><a class="ems-disclosure__document" href="https://image.edaymall.com/images/mail/news/dcf/dcf2022/html/files/esg/preview/S01.html?v=20261224-pdf-amend-v1" target="_blank" rel="noopener" aria-label="인권 관련 고충처리 현황 PDF 새 창 열기">인권 관련 고충처리 현황</a></td>
+                    <td class="ems-disclosure__date"><time datetime="2026-12-23">2026-12-23</time></td>
+                    <td class="ems-disclosure__download-cell"><div class="ems-disclosure__downloads"><a class="ems-disclosure__download" href="https://image.edaymall.com/images/mail/news/dcf/dcf2022/html/files/esg/%EC%9D%B8%EA%B6%8C%20%EA%B4%80%EB%A0%A8%20%EA%B3%A0%EC%B6%A9%EC%B2%98%EB%A6%AC%20%ED%98%84%ED%99%A9.pdf?v=20261224-pdf-amend-v1" download="인권 관련 고충처리 현황.pdf" aria-label="인권 관련 고충처리 현황 PDF 다운로드"><span class="ems-disclosure__download-text">다운</span><span class="ems-disclosure__download-arrow" aria-hidden="true"></span></a></div></td>
+                  </tr>
+                  <tr data-esg-document="S02" data-esg-domain="S">
+                    <td class="ems-disclosure__category">성과</td>
+                    <td class="ems-disclosure__document-cell"><a class="ems-disclosure__document" href="https://image.edaymall.com/images/mail/news/dcf/dcf2022/html/files/esg/preview/S02.html?v=20261224-performance-ci-v1" target="_blank" rel="noopener" aria-label="임직원 자발적 이직률 PDF 새 창 열기">임직원 자발적 이직률</a></td>
+                    <td class="ems-disclosure__date"><time datetime="2026-12-23">2026-12-23</time></td>
+                    <td class="ems-disclosure__download-cell"><div class="ems-disclosure__downloads"><a class="ems-disclosure__download" href="https://image.edaymall.com/images/mail/news/dcf/dcf2022/html/files/esg/%EC%9E%84%EC%A7%81%EC%9B%90%20%EC%9E%90%EB%B0%9C%EC%A0%81%20%EC%9D%B4%EC%A7%81%EB%A5%A0.pdf?v=20261224-performance-ci-v1" download="임직원 자발적 이직률.pdf" aria-label="임직원 자발적 이직률 PDF 다운로드"><span class="ems-disclosure__download-text">다운</span><span class="ems-disclosure__download-arrow" aria-hidden="true"></span></a></div></td>
+                  </tr>
+                  <tr data-esg-document="S03" data-esg-domain="S">
+                    <td class="ems-disclosure__category">성과</td>
+                    <td class="ems-disclosure__document-cell"><a class="ems-disclosure__document" href="https://image.edaymall.com/images/mail/news/dcf/dcf2022/html/files/esg/preview/S03.html?v=20261224-performance-ci-v1" target="_blank" rel="noopener" aria-label="임직원 교육훈련 프로그램 실적 PDF 새 창 열기">임직원 교육훈련 프로그램 실적</a></td>
+                    <td class="ems-disclosure__date"><time datetime="2026-12-23">2026-12-23</time></td>
+                    <td class="ems-disclosure__download-cell"><div class="ems-disclosure__downloads"><a class="ems-disclosure__download" href="https://image.edaymall.com/images/mail/news/dcf/dcf2022/html/files/esg/%EC%9E%84%EC%A7%81%EC%9B%90%20%EA%B5%90%EC%9C%A1%ED%9B%88%EB%A0%A8%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%20%EC%8B%A4%EC%A0%81.pdf?v=20261224-performance-ci-v1" download="임직원 교육훈련 프로그램 실적.pdf" aria-label="임직원 교육훈련 프로그램 실적 PDF 다운로드"><span class="ems-disclosure__download-text">다운</span><span class="ems-disclosure__download-arrow" aria-hidden="true"></span></a></div></td>
+                  </tr>
+                  <tr data-esg-document="S04" data-esg-domain="S">
+                    <td class="ems-disclosure__category">인증</td>
+                    <td class="ems-disclosure__document-cell"><a class="ems-disclosure__document" href="https://image.edaymall.com/images/mail/news/dcf/dcf2022/html/files/esg/preview/S04.html?v=20261224-pdf-amend-v1" target="_blank" rel="noopener" aria-label="제품 및 서비스 안전성 평가 인증 현황 PDF 새 창 열기">제품 및 서비스 안전성 평가 인증 현황</a></td>
+                    <td class="ems-disclosure__date"><time datetime="2026-12-23">2026-12-23</time></td>
+                    <td class="ems-disclosure__download-cell"><div class="ems-disclosure__downloads"><a class="ems-disclosure__download" href="https://image.edaymall.com/images/mail/news/dcf/dcf2022/html/files/esg/%EC%A0%9C%ED%92%88%20%EB%B0%8F%20%EC%84%9C%EB%B9%84%EC%8A%A4%20%EC%95%88%EC%A0%84%EC%84%B1%20%ED%8F%89%EA%B0%80%20%EC%9D%B8%EC%A6%9D%20%ED%98%84%ED%99%A9.pdf?v=20261224-pdf-amend-v1" download="제품 및 서비스 안전성 평가 인증 현황.pdf" aria-label="제품 및 서비스 안전성 평가 인증 현황 PDF 다운로드"><span class="ems-disclosure__download-text">다운</span><span class="ems-disclosure__download-arrow" aria-hidden="true"></span></a></div></td>
+                  </tr>
+                  <tr data-esg-document="S05" data-esg-domain="S">
+                    <td class="ems-disclosure__category">성과</td>
+                    <td class="ems-disclosure__document-cell"><a class="ems-disclosure__document" href="https://image.edaymall.com/images/mail/news/dcf/dcf2022/html/files/esg/preview/S05.html?v=20261224-performance-ci-v1" target="_blank" rel="noopener" aria-label="산업재해율 PDF 새 창 열기">산업재해율</a></td>
+                    <td class="ems-disclosure__date"><time datetime="2026-12-23">2026-12-23</time></td>
+                    <td class="ems-disclosure__download-cell"><div class="ems-disclosure__downloads"><a class="ems-disclosure__download" href="https://image.edaymall.com/images/mail/news/dcf/dcf2022/html/files/esg/%EC%82%B0%EC%97%85%EC%9E%AC%ED%95%B4%EC%9C%A8.pdf?v=20261224-performance-ci-v1" download="산업재해율.pdf" aria-label="산업재해율 PDF 다운로드"><span class="ems-disclosure__download-text">다운</span><span class="ems-disclosure__download-arrow" aria-hidden="true"></span></a></div></td>
+                  </tr>
+                  <tr data-esg-document="S06" data-esg-domain="S">
+                    <td class="ems-disclosure__category">성과</td>
+                    <td class="ems-disclosure__document-cell"><a class="ems-disclosure__document" href="https://image.edaymall.com/images/mail/news/dcf/dcf2022/html/files/esg/preview/S06.html?v=20261224-performance-ci-v1" target="_blank" rel="noopener" aria-label="사회공헌 프로그램 운영성과 PDF 새 창 열기">사회공헌 프로그램 운영성과</a></td>
+                    <td class="ems-disclosure__date"><time datetime="2026-12-23">2026-12-23</time></td>
+                    <td class="ems-disclosure__download-cell"><div class="ems-disclosure__downloads"><a class="ems-disclosure__download" href="https://image.edaymall.com/images/mail/news/dcf/dcf2022/html/files/esg/%EC%82%AC%ED%9A%8C%EA%B3%B5%ED%97%8C%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%20%EC%9A%B4%EC%98%81%EC%84%B1%EA%B3%BC.pdf?v=20261224-performance-ci-v1" download="사회공헌 프로그램 운영성과.pdf" aria-label="사회공헌 프로그램 운영성과 PDF 다운로드"><span class="ems-disclosure__download-text">다운</span><span class="ems-disclosure__download-arrow" aria-hidden="true"></span></a></div></td>
+                  </tr>
+                  <tr data-esg-document="S07" data-esg-domain="S">
+                    <td class="ems-disclosure__category">인증</td>
+                    <td class="ems-disclosure__document-cell"><a class="ems-disclosure__document" href="https://image.edaymall.com/images/mail/news/dcf/dcf2022/html/files/esg/preview/S07.html" target="_blank" rel="noopener" aria-label="ISO 45001 안전보건경영시스템 인증서 PDF 새 창 열기">ISO 45001 안전보건경영시스템 인증서</a></td>
+                    <td class="ems-disclosure__date"><time datetime="2026-12-23">2026-12-23</time></td>
+                    <td class="ems-disclosure__download-cell"><div class="ems-disclosure__downloads"><a class="ems-disclosure__download" href="https://image.edaymall.com/images/mail/news/dcf/dcf2022/html/files/esg/ISO%2045001%20%EC%95%88%EC%A0%84%EB%B3%B4%EA%B1%B4%EA%B2%BD%EC%98%81%EC%8B%9C%EC%8A%A4%ED%85%9C%20%EC%9D%B8%EC%A6%9D%EC%84%9C.pdf" download="ISO 45001 안전보건경영시스템 인증서.pdf" aria-label="ISO 45001 안전보건경영시스템 인증서 PDF 다운로드"><span class="ems-disclosure__download-text">다운</span><span class="ems-disclosure__download-arrow" aria-hidden="true"></span></a></div></td>
+                  </tr>
+                  <tr data-esg-document="S08" data-esg-domain="S">
+                    <td class="ems-disclosure__category">인증</td>
+                    <td class="ems-disclosure__document-cell"><a class="ems-disclosure__document" href="https://image.edaymall.com/images/mail/news/dcf/dcf2022/html/files/esg/preview/S08.html" target="_blank" rel="noopener" aria-label="소비자중심경영(CCM) 기업 지정확인서 PDF 새 창 열기">소비자중심경영(CCM) 기업 지정확인서</a></td>
+                    <td class="ems-disclosure__date"><time datetime="2026-12-23">2026-12-23</time></td>
+                    <td class="ems-disclosure__download-cell"><div class="ems-disclosure__downloads"><a class="ems-disclosure__download" href="https://image.edaymall.com/images/mail/news/dcf/dcf2022/html/files/esg/%EC%86%8C%EB%B9%84%EC%9E%90%EC%A4%91%EC%8B%AC%EA%B2%BD%EC%98%81(CCM)%20%EA%B8%B0%EC%97%85%20%EC%A7%80%EC%A0%95%ED%99%95%EC%9D%B8%EC%84%9C.pdf" download="소비자중심경영(CCM) 기업 지정확인서.pdf" aria-label="소비자중심경영(CCM) 기업 지정확인서 PDF 다운로드"><span class="ems-disclosure__download-text">다운</span><span class="ems-disclosure__download-arrow" aria-hidden="true"></span></a></div></td>
+                  </tr>
+                  <tr data-esg-document="S09" data-esg-domain="S">
+                    <td class="ems-disclosure__category">인증</td>
+                    <td class="ems-disclosure__document-cell"><a class="ems-disclosure__document" href="https://image.edaymall.com/images/mail/news/dcf/dcf2022/html/files/esg/preview/S09.html" target="_blank" rel="noopener" aria-label="가족친화기업 인증서 PDF 새 창 열기">가족친화기업 인증서</a></td>
+                    <td class="ems-disclosure__date"><time datetime="2026-12-23">2026-12-23</time></td>
+                    <td class="ems-disclosure__download-cell"><div class="ems-disclosure__downloads"><a class="ems-disclosure__download" href="https://image.edaymall.com/images/mail/news/dcf/dcf2022/html/files/esg/%EA%B0%80%EC%A1%B1%EC%B9%9C%ED%99%94%EA%B8%B0%EC%97%85%20%EC%9D%B8%EC%A6%9D%EC%84%9C.pdf" download="가족친화기업 인증서.pdf" aria-label="가족친화기업 인증서 PDF 다운로드"><span class="ems-disclosure__download-text">다운</span><span class="ems-disclosure__download-arrow" aria-hidden="true"></span></a></div></td>
+                  </tr>
+                  <tr data-esg-document="G01" data-esg-domain="G">
+                    <td class="ems-disclosure__category">성과</td>
+                    <td class="ems-disclosure__document-cell"><a class="ems-disclosure__document" href="https://image.edaymall.com/images/mail/news/dcf/dcf2022/html/files/esg/preview/G01.html?v=20261224-performance-ci-v1" target="_blank" rel="noopener" aria-label="외부 회계감사 실적 PDF 새 창 열기">외부 회계감사 실적</a></td>
+                    <td class="ems-disclosure__date"><time datetime="2026-12-23">2026-12-23</time></td>
+                    <td class="ems-disclosure__download-cell"><div class="ems-disclosure__downloads"><a class="ems-disclosure__download" href="https://image.edaymall.com/images/mail/news/dcf/dcf2022/html/files/esg/%EC%99%B8%EB%B6%80%20%ED%9A%8C%EA%B3%84%EA%B0%90%EC%82%AC%20%EC%8B%A4%EC%A0%81.pdf?v=20261224-performance-ci-v1" download="외부 회계감사 실적.pdf" aria-label="외부 회계감사 실적 PDF 다운로드"><span class="ems-disclosure__download-text">다운</span><span class="ems-disclosure__download-arrow" aria-hidden="true"></span></a></div></td>
+                  </tr>
+                  <tr data-esg-document="G02" data-esg-domain="G">
+                    <td class="ems-disclosure__category">정책</td>
+                    <td class="ems-disclosure__document-cell"><a class="ems-disclosure__document" href="https://image.edaymall.com/images/mail/news/dcf/dcf2022/html/files/esg/preview/G02.html?v=20261224-policy-page2" target="_blank" rel="noopener" aria-label="규범준수 및 부패방지 경영방침 PDF 새 창 열기">규범준수 및 부패방지 경영방침</a></td>
+                    <td class="ems-disclosure__date"><time datetime="2026-12-23">2026-12-23</time></td>
+                    <td class="ems-disclosure__download-cell"><div class="ems-disclosure__downloads"><a class="ems-disclosure__download" href="https://image.edaymall.com/images/mail/news/dcf/dcf2022/html/files/esg/%EA%B7%9C%EB%B2%94%EC%A4%80%EC%88%98%20%EB%B0%8F%20%EB%B6%80%ED%8C%A8%EB%B0%A9%EC%A7%80%20%EA%B2%BD%EC%98%81%EB%B0%A9%EC%B9%A8.pdf?v=20261224-policy-page2" download="규범준수 및 부패방지 경영방침.pdf" aria-label="규범준수 및 부패방지 경영방침 PDF 다운로드"><span class="ems-disclosure__download-text">다운</span><span class="ems-disclosure__download-arrow" aria-hidden="true"></span></a></div></td>
+                  </tr>
+                  <tr data-esg-document="G03" data-esg-domain="G">
+                    <td class="ems-disclosure__category">인증</td>
+                    <td class="ems-disclosure__document-cell"><a class="ems-disclosure__document" href="https://image.edaymall.com/images/mail/news/dcf/dcf2022/html/files/esg/preview/G03.html" target="_blank" rel="noopener" aria-label="ISO 37301 규범준수경영시스템 인증서 PDF 새 창 열기">ISO 37301 규범준수경영시스템 인증서</a></td>
+                    <td class="ems-disclosure__date"><time datetime="2026-12-23">2026-12-23</time></td>
+                    <td class="ems-disclosure__download-cell"><div class="ems-disclosure__downloads"><a class="ems-disclosure__download" href="https://image.edaymall.com/images/mail/news/dcf/dcf2022/html/files/esg/ISO%2037301%20%EA%B7%9C%EB%B2%94%EC%A4%80%EC%88%98%EA%B2%BD%EC%98%81%EC%8B%9C%EC%8A%A4%ED%85%9C%20%EC%9D%B8%EC%A6%9D%EC%84%9C.pdf" download="ISO 37301 규범준수경영시스템 인증서.pdf" aria-label="ISO 37301 규범준수경영시스템 인증서 PDF 다운로드"><span class="ems-disclosure__download-text">다운</span><span class="ems-disclosure__download-arrow" aria-hidden="true"></span></a></div></td>
+                  </tr>
+                  <tr data-esg-document="G04" data-esg-domain="G">
+                    <td class="ems-disclosure__category">인증</td>
+                    <td class="ems-disclosure__document-cell"><a class="ems-disclosure__document" href="https://image.edaymall.com/images/mail/news/dcf/dcf2022/html/files/esg/preview/G04.html" target="_blank" rel="noopener" aria-label="ISO 37001 부패방지경영시스템 인증서 PDF 새 창 열기">ISO 37001 부패방지경영시스템 인증서</a></td>
+                    <td class="ems-disclosure__date"><time datetime="2026-12-23">2026-12-23</time></td>
+                    <td class="ems-disclosure__download-cell"><div class="ems-disclosure__downloads"><a class="ems-disclosure__download" href="https://image.edaymall.com/images/mail/news/dcf/dcf2022/html/files/esg/ISO%2037001%20%EB%B6%80%ED%8C%A8%EB%B0%A9%EC%A7%80%EA%B2%BD%EC%98%81%EC%8B%9C%EC%8A%A4%ED%85%9C%20%EC%9D%B8%EC%A6%9D%EC%84%9C.pdf" download="ISO 37001 부패방지경영시스템 인증서.pdf" aria-label="ISO 37001 부패방지경영시스템 인증서 PDF 다운로드"><span class="ems-disclosure__download-text">다운</span><span class="ems-disclosure__download-arrow" aria-hidden="true"></span></a></div></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <nav class="ems-disclosure__pagination" id="ems-disclosure-pagination" aria-label="ESG 자료 목록 페이지" hidden></nav>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+	<!-- ================================  
+		// Content
+	================================ -->
+
+	<!-- ================================ Footer ================================ -->
+	<footer th:replace="fragments/mainFooter :: footerFragment"></footer>
+	<!-- ================================ // Footer ================================ -->
+	<script src="/common/js/esg-disclosure.js?ver=1.0"></script>
+</body>
+</html>

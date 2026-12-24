@@ -132,5 +132,11 @@ public class CompanyController {
         return "company/notice";
     }
 
+    /** ESG 정보 공개 */
+    @GetMapping("/company/esg_disclosure")
+    public String openEsgDisclosure(Model model) {
+        return "company/esg_disclosure";
+    }
+
 
 }

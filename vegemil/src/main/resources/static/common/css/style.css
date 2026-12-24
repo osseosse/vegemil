@@ -492,6 +492,9 @@
     .subTopProfile{position:relative;  background: url(https://image.edaymall.com/images/dcf/vegemil/img/company/subTopProfile.jpg) no-repeat scroll 0 0; left:0; top:0; background-position:center; width:100%;-webkit-background-size: cover;background-size: cover;z-index:1; text-align:center}
     .subTopGreetingsPhD{position:relative;  background: url(https://image.edaymall.com/images/dcf/vegemil/img/R&D/subTopGreetinsPhD.jpg) no-repeat scroll 0 0; left:0; top:0; background-position:center; width:100%;-webkit-background-size: cover;background-size: cover;z-index:1; text-align:center}
     .subTopHaccp{position:relative;  background: url(https://image.edaymall.com/images/dcf/vegemil/img/R&D/subTopHaccp.jpg) no-repeat scroll 0 0; left:0; top:0; background-position:center; width:100%;-webkit-background-size: cover;background-size: cover;z-index:1; text-align:center}
+    .subTopEsgDisclosure{position:relative; background:#fcf1e8 url(https://image.edaymall.com/images/mail/news/dcf/dcf2022/html/img/company/subTopEsgDisclosure.png?v=20261223-soy-field) no-repeat scroll 0 0; left:0; top:0; background-position:center; width:100%; -webkit-background-size:max(108%, 1426px) auto; background-size:max(108%, 1426px) auto; z-index:1; text-align:center}
+    .subTopEsgDisclosure .centerH{width:90%}
+    .subTopEsgDisclosure .esg-disclosure-accent{color:#3179c4}
     .subTopFssc{position:relative;  background: url(https://image.edaymall.com/images/dcf/vegemil/img/R&D/subTopFssc.jpg) no-repeat scroll 0 0; left:0; top:0; background-position:center; width:100%;-webkit-background-size: cover;background-size: cover;z-index:1; text-align:center}
     .subTopHalal{position:relative;  background: url(https://image.edaymall.com/images/dcf/vegemil/img/R&D/subTopHalal.jpg) no-repeat scroll 0 0; left:0; top:0; background-position:center; width:100%;-webkit-background-size: cover;background-size: cover;z-index:1; text-align:center}
     .subTopEpd{position:relative;  background: url(https://image.edaymall.com/images/dcf/vegemil/img/R&D/subTopEnvironment.jpg) no-repeat scroll 0 0; left:0; top:0; background-position:center; width:100%;-webkit-background-size: cover;background-size: cover;z-index:1; text-align:center}
@@ -3608,6 +3611,7 @@ button:hover:before {content:"Reply!"}
 
 
 @media (max-width: 1200px) {
+	.subTopEsgDisclosure{background-size:max(108%, 875px) auto}
 	/* display None*/
 	.wView {position:relative !important;}
 	.mView {display:none !important;}
@@ -4979,6 +4983,8 @@ background: url(https://image.edaymall.com/images/dcf/vegemil/img/company/vs_pho
 
 
 @media (max-width: 768px) {
+	.subTopEsgDisclosure .centerH{top:25%}
+	.subTopEsgDisclosure{background-image:url(https://image.edaymall.com/images/mail/news/dcf/dcf2022/html/img/company/subTopEsgDisclosure_m.png?v=20261223-mobile-recomposed),url(https://image.edaymall.com/images/mail/news/dcf/dcf2022/html/common/img/esg-paper-texture-20261223.png);background-position:center 80%,center top;background-size:100% auto,600px auto;background-repeat:no-repeat,repeat}
 	.centerMo{text-align: center;}
 	/* display None*/
 	.wView {display:none !important;}
@@ -5527,3 +5533,598 @@ background: url(https://image.edaymall.com/images/dcf/vegemil/img/company/vs_pho
 
 
 
+
+
+/* ===== ESG DISCLOSURE BOARD - 2026-12-15 ===== */
+/* 환경경영 본문 마지막 콘텐츠 다음, 푸터 앞에 삽입하는 자료실 전용 스타일 */
+.ems-disclosure-area {
+  margin: 20px 0 0;
+  background: #fff;
+}
+
+.ems-disclosure-area .ems-disclosure {
+  margin: 0 auto;
+}
+
+.ems-disclosure,
+.ems-disclosure * {
+  box-sizing: border-box;
+}
+
+.ems-disclosure {
+  --ems-brand: #1f78c2;
+  --ems-brand-hover: #155b96;
+  --ems-brand-soft: #f3f8fc;
+  --ems-brand-line: #cbdfea;
+  --ems-ink: #111;
+  --ems-radius: 12px;
+  --ems-control-radius: 8px;
+  display: block;
+  width: 100%;
+  margin: 100px auto 110px;
+  color: var(--ems-ink);
+  font-family: "Noto Sans KR", "Malgun Gothic", "맑은 고딕", sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.6;
+}
+
+.ems-disclosure .ems-disclosure__header {
+  margin: 0;
+  padding-top: 80px;
+  border-bottom: 2px solid var(--ems-brand);
+  background: #f1f1f1;
+}
+
+.ems-disclosure .ems-disclosure__content {
+  width: 100%;
+  min-width: 0;
+  padding: 32px 0 110px;
+  background: #fff;
+}
+
+.ems-disclosure .ems-disclosure__inner {
+  width: calc(100% - 48px);
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.ems-disclosure .ems-disclosure__accent {
+  color: var(--ems-brand);
+}
+
+.ems-disclosure .ems-disclosure__heading {
+  margin: 0;
+  color: var(--ems-ink);
+  font-size: 36px;
+  font-weight: 500;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.ems-disclosure .ems-disclosure__tabs {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin-top: 30px;
+  border: 1px solid var(--ems-brand-line);
+  border-bottom: 0;
+  border-radius: var(--ems-radius) var(--ems-radius) 0 0;
+  overflow: hidden;
+}
+
+.ems-disclosure .ems-disclosure__tab {
+  min-width: 0;
+  min-height: 56px;
+  padding: 12px 8px;
+  border: 0;
+  border-left: 1px solid var(--ems-brand-line);
+  background: #fff;
+  color: var(--ems-ink);
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.5;
+  cursor: pointer;
+}
+
+.ems-disclosure .ems-disclosure__tab:first-child { border-left: 0; }
+.ems-disclosure .ems-disclosure__tab:hover { background: var(--ems-brand-soft); }
+.ems-disclosure .ems-disclosure__tab[aria-pressed="true"] {
+  background: var(--ems-brand);
+  color: #fff;
+}
+
+.ems-disclosure .ems-disclosure__tab:focus-visible {
+  outline: 2px solid var(--ems-ink);
+  outline-offset: -4px;
+}
+
+.ems-disclosure .ems-disclosure__label {
+  display: none;
+}
+
+.ems-disclosure .ems-disclosure__title {
+  margin: 0 0 30px;
+  color: var(--ems-ink);
+  font-size: 28px;
+  font-weight: 400;
+  letter-spacing: -1px;
+  line-height: 1.5;
+}
+
+.ems-disclosure .ems-disclosure__search {
+  display: flex;
+  justify-content: flex-end;
+  gap: 5px;
+  margin-bottom: 20px;
+}
+
+.ems-disclosure .ems-disclosure__search select,
+.ems-disclosure .ems-disclosure__search input,
+.ems-disclosure button {
+  margin: 0;
+  border-radius: 0;
+  color: inherit;
+  font: inherit;
+  letter-spacing: normal;
+  text-transform: none;
+}
+
+.ems-disclosure .ems-disclosure__search select {
+  width: 85px;
+  height: 37px;
+  padding: 0 10px;
+  border: 1px solid #c4c4c8;
+  border-radius: var(--ems-control-radius);
+  background-color: #fff;
+}
+
+.ems-disclosure .ems-disclosure__search-field {
+  display: flex;
+  width: 219px;
+}
+
+.ems-disclosure .ems-disclosure__search input {
+  width: 0;
+  min-width: 0;
+  height: 37px;
+  flex: 1;
+  padding: 0 10px;
+  border: 1px solid #e5e5e8;
+  border-right: 0;
+  border-radius: var(--ems-control-radius) 0 0 var(--ems-control-radius);
+  background: #fff;
+  appearance: none;
+}
+
+.ems-disclosure .ems-disclosure__search-button {
+  display: grid;
+  width: 37px;
+  height: 37px;
+  flex: 0 0 37px;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  background: var(--ems-brand);
+  border-radius: 0 var(--ems-control-radius) var(--ems-control-radius) 0;
+  color: #fff;
+  cursor: pointer;
+}
+
+.ems-disclosure .ems-disclosure__search-button svg {
+  display: block;
+  width: 23px;
+  height: 23px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-width: 2.5;
+}
+
+.ems-disclosure .ems-disclosure__table-box {
+  width: 100%;
+  background: #fff;
+}
+
+.ems-disclosure .ems-disclosure__table {
+  width: 100%;
+  margin: 0;
+  border: 0;
+  border-collapse: separate;
+  border-spacing: 0;
+  table-layout: fixed;
+  background: #fff;
+}
+
+.ems-disclosure .ems-disclosure__col-category { width: 100px; }
+.ems-disclosure .ems-disclosure__col-date { width: 140px; }
+.ems-disclosure .ems-disclosure__col-download { width: 140px; }
+
+.ems-disclosure .ems-disclosure__table th {
+  height: 47px;
+  padding: 10px 8px;
+  border: 0;
+  border-top: 1px solid var(--ems-brand);
+  border-bottom: 1px solid var(--ems-brand);
+  background: var(--ems-brand-soft);
+  color: #222;
+  font-weight: 400;
+  text-align: center;
+}
+
+.ems-disclosure .ems-disclosure__table thead th:first-child {
+  border-left: 1px solid var(--ems-brand);
+  border-radius: 24px 0 0 24px;
+}
+
+.ems-disclosure .ems-disclosure__table thead th:last-child {
+  border-right: 1px solid var(--ems-brand);
+  border-radius: 0 24px 24px 0;
+}
+
+.ems-disclosure .ems-disclosure__table td {
+  height: 59px;
+  padding: 13px 8px;
+  border: 0;
+  border-bottom: 1px solid #e8e8e8;
+  background: #fff;
+  vertical-align: middle;
+}
+
+.ems-disclosure .ems-disclosure__category,
+.ems-disclosure .ems-disclosure__date,
+.ems-disclosure .ems-disclosure__download-cell {
+  text-align: center;
+}
+
+.ems-disclosure .ems-disclosure__category {
+  color: var(--ems-ink);
+}
+
+.ems-disclosure .ems-disclosure__date {
+  white-space: nowrap;
+}
+
+.ems-disclosure .ems-disclosure__document {
+  display: inline-block;
+  max-width: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+  cursor: pointer;
+}
+
+.ems-disclosure .ems-disclosure__download {
+  display: inline-flex;
+  width: 85px;
+  height: 30px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0;
+  border: 2px solid #1111118a;
+  border-radius: var(--ems-control-radius);
+  overflow: hidden;
+  background: #fff;
+  color: var(--ems-ink);
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1;
+  text-decoration: none;
+  vertical-align: middle;
+  cursor: pointer;
+}
+
+.ems-disclosure .ems-disclosure__download-text {
+  flex: 1;
+  text-align: center;
+}
+
+.ems-disclosure .ems-disclosure__download-arrow {
+  display: grid;
+  width: 26px;
+  height: 100%;
+  flex: 0 0 26px;
+  place-items: center;
+  border-left: 1px solid;
+  border-left-color: inherit;
+}
+
+.ems-disclosure .ems-disclosure__download-arrow::after {
+  width: 5px;
+  height: 5px;
+  border-top: 1px solid currentColor;
+  border-right: 1px solid currentColor;
+  content: "";
+  transform: rotate(45deg);
+}
+
+.ems-disclosure .ems-disclosure__pagination {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 30px;
+}
+
+.ems-disclosure .ems-disclosure__page {
+  display: grid;
+  width: 36px;
+  height: 36px;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  cursor: pointer;
+}
+
+.ems-disclosure .ems-disclosure__page[aria-current="page"] {
+  background: #757575;
+  color: #fff;
+}
+
+.ems-disclosure .ems-disclosure__document:hover {
+  color: var(--ems-brand);
+  text-decoration: underline;
+}
+.ems-disclosure .ems-disclosure__download:hover {
+  border-color: var(--ems-brand);
+  background: var(--ems-brand-soft);
+  color: var(--ems-brand);
+}
+.ems-disclosure .ems-disclosure__search-button:hover { background: var(--ems-brand-hover); }
+.ems-disclosure :is(button, input, select):focus-visible {
+  outline: 2px solid var(--ems-brand);
+  outline-offset: 3px;
+}
+
+.ems-disclosure .ems-disclosure__sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  border: 0;
+  clip: rect(0, 0, 0, 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+  font-size: 1px;
+  line-height: 1;
+  visibility: visible;
+}
+
+@media (max-width: 1024px) {
+  .ems-disclosure .ems-disclosure__col-category { width: 65px; }
+  .ems-disclosure .ems-disclosure__col-date { width: 110px; }
+  .ems-disclosure .ems-disclosure__col-download { width: 105px; }
+}
+
+@media (max-width: 767px) {
+  .ems-disclosure-area {
+    margin-top: 16px;
+  }
+  .ems-disclosure {
+    display: block;
+    margin: 64px auto 72px;
+  }
+  .ems-disclosure .ems-disclosure__header { padding-top: 48px; }
+  .ems-disclosure .ems-disclosure__content { padding: 28px 0 72px; }
+  .ems-disclosure .ems-disclosure__inner { width: calc(100% - 40px); }
+  .ems-disclosure .ems-disclosure__heading { font-size: 28px; }
+  .ems-disclosure .ems-disclosure__tabs { margin-top: 24px; }
+  .ems-disclosure .ems-disclosure__tab {
+    min-height: 50px;
+    padding: 12px 4px;
+    font-size: 13px;
+  }
+  .ems-disclosure .ems-disclosure__title {
+    margin: 0 0 24px;
+    font-size: 25px;
+  }
+  .ems-disclosure .ems-disclosure__search-field {
+    width: auto;
+    flex: 1;
+  }
+  .ems-disclosure .ems-disclosure__table-box {
+    overflow: hidden;
+    border-top: 2px solid var(--ems-brand);
+    border-radius: var(--ems-radius) var(--ems-radius) 0 0;
+  }
+  .ems-disclosure .ems-disclosure__table,
+  .ems-disclosure .ems-disclosure__table tbody {
+    display: block;
+  }
+  .ems-disclosure .ems-disclosure__table colgroup { display: none; }
+  .ems-disclosure .ems-disclosure__table thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  .ems-disclosure .ems-disclosure__table tbody tr {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 75px;
+    gap: 6px 12px;
+    padding: 17px 0;
+    border-bottom: 1px solid #e8e8e8;
+  }
+  .ems-disclosure .ems-disclosure__table td {
+    height: auto;
+    padding: 0;
+    border: 0;
+    text-align: left;
+  }
+  .ems-disclosure .ems-disclosure__category {
+    grid-area: 1 / 1;
+    color: var(--ems-ink);
+    font-size: 12px;
+  }
+  .ems-disclosure .ems-disclosure__document-cell { grid-area: 2 / 1; }
+  .ems-disclosure .ems-disclosure__date {
+    grid-area: 3 / 1;
+    color: #656a78;
+    font-size: 12px;
+  }
+  .ems-disclosure .ems-disclosure__download-cell {
+    grid-area: 2 / 2 / 4 / 3;
+    align-self: center;
+  }
+  .ems-disclosure .ems-disclosure__download { width: 75px; }
+  .ems-disclosure .ems-disclosure__document:focus-visible,
+  .ems-disclosure .ems-disclosure__download:focus-visible {
+    outline-offset: -3px;
+  }
+}
+/* ===== END ESG DISCLOSURE BOARD ===== */
+
+
+/* ===== ESG DISCLOSURE PAGE - 2026-12-23 ===== */
+/* 신규 ESG 정보 공개 페이지 - common/css/style.css 자료실 영역 끝에 추가 */
+.esg-disclosure-page .ems-disclosure-area {
+  margin-top: 0;
+}
+
+.esg-disclosure-page .ems-disclosure__header {
+  padding: 0;
+  background: #fcf1e8 url('https://image.edaymall.com/images/mail/news/dcf/dcf2022/html/common/img/esg-paper-texture-20261223.png') repeat center top / 600px auto;
+}
+
+.esg-disclosure-page .ems-disclosure__tabs {
+  margin-top: 0;
+}
+
+.esg-disclosure-page .ems-disclosure__tab[aria-selected="true"] {
+  background: var(--ems-brand);
+  color: #fff;
+}
+
+.esg-disclosure-page .ems-disclosure__col-category {
+  width: 110px;
+}
+
+.esg-disclosure-page .ems-disclosure__category {
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.ems-disclosure .ems-disclosure__downloads {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+}
+
+.esg-disclosure-page .ems-disclosure__download-text {
+  white-space: nowrap;
+}
+
+.ems-disclosure .ems-disclosure__pagination[hidden] {
+  display: none;
+}
+
+.ems-disclosure .ems-disclosure__search[hidden] {
+  display: none;
+}
+
+.ems-disclosure .ems-disclosure__document:focus-visible,
+.ems-disclosure .ems-disclosure__download:focus-visible {
+  outline: 2px solid var(--ems-brand);
+  outline-offset: 3px;
+}
+
+.ems-disclosure .ems-disclosure__table .ems-disclosure__empty-row td {
+  height: 140px;
+  color: #656a78;
+  text-align: center;
+}
+
+@media (max-width: 767px) {
+  .ems-disclosure .ems-disclosure__table tbody tr.ems-disclosure__empty-row {
+    display: block;
+  }
+  .ems-disclosure .ems-disclosure__table .ems-disclosure__empty-row td {
+    display: block;
+    height: auto;
+    padding: 32px 0;
+    text-align: center;
+  }
+  .ems-disclosure .ems-disclosure__document:focus-visible,
+  .ems-disclosure .ems-disclosure__download:focus-visible {
+    outline-offset: -3px;
+  }
+}
+
+.ems-disclosure .ems-disclosure__table tbody tr[hidden] {
+  display: none;
+}
+
+/* PDF preview keeps a readable Korean browser title outside the PDF viewer. */
+body.esg-pdf-preview {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  height: 100dvh;
+  margin: 0;
+  color: #171717;
+  background: #f2f4f6;
+  font-family: "Malgun Gothic", "맑은 고딕", sans-serif;
+}
+
+.esg-pdf-preview__header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 24px;
+  padding: 16px 24px;
+  background: #fff;
+  border-bottom: 1px solid #dce4ed;
+}
+
+.esg-pdf-preview__header h1 {
+  flex: 1 1 240px;
+  margin: 0;
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+.esg-pdf-preview__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.esg-pdf-preview__actions a {
+  padding: 8px 14px;
+  color: #286eae;
+  background: #fff;
+  border: 1px solid #c5d4e3;
+  border-radius: 8px;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.esg-pdf-preview__actions a[download] {
+  color: #fff;
+  background: #3179c4;
+  border-color: #3179c4;
+}
+
+.esg-pdf-preview__actions a:focus-visible {
+  outline: 2px solid #3179c4;
+  outline-offset: 3px;
+}
+
+.esg-pdf-preview__frame {
+  flex: 1 1 auto;
+  width: 100%;
+  min-height: 0;
+  border: 0;
+}
