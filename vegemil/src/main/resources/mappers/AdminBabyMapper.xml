@@ -404,7 +404,8 @@
 		SET
 		<choose>
 			<when test='cRank == "1" or cRank == "2" '>
-				c_update_time = NOW()
+				<!-- 등수가 그대로면(이미지 회전 등) 시간 유지 → 이달의 모델 순서/타이틀 보존. SET은 왼쪽부터 평가되므로 c_rank는 기존 값 -->
+				c_update_time = CASE WHEN c_rank = #{cRank} THEN c_update_time ELSE NOW() END
 			</when>
 			<otherwise>
 				c_update_time = ''
