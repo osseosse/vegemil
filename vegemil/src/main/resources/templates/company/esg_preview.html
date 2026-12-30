@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="ko" xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title th:text="${doc.title + ' | 정식품'}"></title>
+  <link href="/common/css/style.css?ver=1.2" rel="stylesheet">
+</head>
+<body class="esg-pdf-preview">
+  <header class="esg-pdf-preview__header">
+    <h1 th:text="${doc.title}"></h1>
+    <nav class="esg-pdf-preview__actions" aria-label="PDF 문서 작업">
+      <a th:href="${doc.downloadUrl}" th:attr="download=${doc.fileName}">PDF 다운로드</a>
+      <a th:href="${doc.fileUrl}" target="_blank" rel="noopener">원본 PDF 열기 (새 창)</a>
+    </nav>
+  </header>
+  <iframe class="esg-pdf-preview__frame" th:title="|${doc.title} PDF 미리보기|" th:src="|${doc.fileUrl}#view=FitH|"></iframe>
+</body>
+</html>

@@ -144,6 +144,9 @@
                     	<li th:classappend="${#request.requestURI.equals('/admin/manage/publicCenter/printAdList')}? 'active': ''">
                     		<a class="d-flex align-items-center" th:href="@{/admin/manage/publicCenter/printAdList}"><i data-feather="circle"></i><span class="menu-item text-truncate">지면 광고</span></a>
                         </li>                        
+                    	<li th:classappend="${#request.requestURI.startsWith('/admin/manage/esg')}? 'active': ''">
+                    		<a class="d-flex align-items-center" th:href="@{/admin/manage/esg/list}"><i data-feather="circle"></i><span class="menu-item text-truncate">ESG 자료</span></a>
+                        </li>
                     </ul>
                 </li>
                 

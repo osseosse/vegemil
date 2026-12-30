@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ko" xmlns:th="http://www.thymeleaf.org"
+	xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout"
+	layout:decorator="admin/layout/dataLayout">
+
+	<th:block layout:fragment="title">
+		<title>ESG 자료 관리</title>
+	</th:block>
+
+	<th:block layout:fragment="add-css">
+		<style>
+			.esg-form { max-width: 860px; }
+			.esg-form .form-label { font-size: 1rem; }
+			.dark-layout .content-header .content-header-title { color: #d0d2d6 !important; }
+			.dark-layout input[type="date"] { color-scheme: dark; }
+		</style>
+	</th:block>
+
+	<th:block layout:fragment="add-script">
+		<script>
+			$('#esgForm').on('submit', function(event) {
+				event.preventDefault();
+				var button = $('#btnSave').prop('disabled', true);
+
+				$.ajax({
+					url: '/admin/manage/esg/save',
+					type: 'POST',
+					data: new FormData(this),
+					processData: false,
+					contentType: false
+				}).done(function(res) {
+					if (res.result) {
+						alert('저장되었습니다.');
+						location.href = '/admin/manage/esg/list';
+					} else {
+						alert('저장에 실패하였습니다.');
+					}
+				}).fail(function() {
+					alert('저장에 실패하였습니다.\n파일 형식(PDF)과 용량(20MB 미만)을 확인해주세요.');
+				}).always(function() {
+					button.prop('disabled', false);
+				});
+			});
+		</script>
+	</th:block>
+
+	<th:block layout:fragment="content">
+	<div class="app-content content">
+		<div class="content-overlay"></div>
+		<div class="header-navbar-shadow"></div>
+		<div class="content-wrapper container-xxl p-0">
+			<div class="content-header row">
+				<div class="col-12 mb-2">
+					<h2 class="content-header-title float-start mb-0" th:text="${doc.idx == null ? 'ESG 자료 등록' : 'ESG 자료 수정'}"></h2>
+					<div class="breadcrumb-wrapper">
+						<ol class="breadcrumb">
+							<li class="breadcrumb-item">홍보</li>
+							<li class="breadcrumb-item"><a th:href="@{/admin/manage/esg/list}">ESG 자료</a></li>
+						</ol>
+					</div>
+				</div>
+			</div>
+			<div class="content-body">
+				<form id="esgForm" class="card esg-form">
+					<input type="hidden" name="idx" th:if="${doc.idx != null}" th:value="${doc.idx}" />
+					<div class="card-body row g-2">
+						<div class="col-12">
+							<label class="form-label" for="title">제목</label>
+							<input type="text" class="form-control" id="title" name="title" maxlength="200" required th:value="${doc.title}" />
+						</div>
+						<div class="col-12">
+							<label class="form-label" for="uploadFile">PDF 파일 (20MB 미만)</label>
+							<input type="file" class="form-control" id="uploadFile" name="uploadFile" accept=".pdf" th:required="${doc.idx == null}" />
+							<small class="d-block mt-50" th:if="${doc.idx != null}">현재 파일: <a th:href="${doc.fileUrl}" target="_blank" rel="noopener" th:text="${doc.fileName}"></a></small>
+						</div>
+						<div class="col-md-6">
+							<label class="form-label" for="domain">영역</label>
+							<select class="form-select" id="domain" name="domain" th:field="${doc.domain}">
+								<option value="E">환경경영 (E)</option>
+								<option value="S">사회적 가치 (S)</option>
+								<option value="G">지배구조 (G)</option>
+							</select>
+						</div>
+						<div class="col-md-6">
+							<label class="form-label" for="category">분류</label>
+							<select class="form-select" id="category" name="category" th:field="${doc.category}">
+								<option value="성과">성과</option>
+								<option value="인증">인증</option>
+								<option value="정책">정책</option>
+							</select>
+						</div>
+						<div class="col-md-6">
+							<label class="form-label" for="regDate">등록일</label>
+							<input type="date" class="form-control" id="regDate" name="regDate" required
+								th:value="${doc.regDate ?: #dates.format(#dates.createNow(), 'yyyy-MM-dd')}" />
+						</div>
+						<div class="col-md-6">
+							<label class="form-label" for="useYn">노출 여부</label>
+							<select class="form-select" id="useYn" name="useYn" th:field="${doc.useYn}">
+								<option value="Y">노출</option>
+								<option value="N">숨김</option>
+							</select>
+						</div>
+						<div class="col-md-6">
+							<label class="form-label" for="sortOrder">순서 (작은 숫자가 먼저)</label>
+							<input type="number" class="form-control" id="sortOrder" name="sortOrder" min="0" required th:value="${doc.sortOrder ?: 100}" />
+						</div>
+						<div class="col-12 text-end">
+							<button type="submit" id="btnSave" class="btn btn-primary me-1">저장</button>
+							<a class="btn btn-outline-secondary" th:href="@{/admin/manage/esg/list}">취소</a>
+						</div>
+					</div>
+				</form>
+			</div>
+		</div>
+	</div>
+	<div class="sidenav-overlay"></div>
+	<div class="drag-target"></div>
+	</th:block>
+</html>

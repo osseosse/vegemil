@@ -22,6 +22,7 @@ import com.vegemil.domain.AdminAviCFDTO;
 import com.vegemil.domain.AdminRadioCMDTO;
 import com.vegemil.domain.AdminVideoContestDTO;
 import com.vegemil.domain.AgencyDTO;
+import com.vegemil.domain.EsgDocumentDTO;
 import com.vegemil.domain.MediaNewsDTO;
 import com.vegemil.domain.SearchDTO;
 import com.vegemil.service.AdminAdEtcService;
@@ -30,6 +31,7 @@ import com.vegemil.service.AdminAviRadioCMService;
 import com.vegemil.service.AdminPrintADService;
 import com.vegemil.service.AdminVideoContestService;
 import com.vegemil.service.CompanyService;
+import com.vegemil.service.EsgDocumentService;
 
 import lombok.RequiredArgsConstructor;
 
@@ -39,6 +41,8 @@ public class CompanyController {
 
 	@Autowired
     private final CompanyService companyService;
+
+	private final EsgDocumentService esgDocumentService;
 	
 	@Autowired
 	private AdminAviCFService adminAviCFService;
@@ -135,7 +139,20 @@ public class CompanyController {
     /** ESG 정보 공개 */
     @GetMapping("/company/esg_disclosure")
     public String openEsgDisclosure(Model model) {
+        model.addAttribute("documents", esgDocumentService.getPublicList());
         return "company/esg_disclosure";
+    }
+
+    /** ESG 자료 PDF 미리보기 */
+    @GetMapping("/company/esg_disclosure/{idx}")
+    public String openEsgPreview(@PathVariable("idx") Long idx, Model model) {
+        EsgDocumentDTO document = esgDocumentService.get(idx);
+        // 삭제되거나 숨긴 자료는 목록으로 이동
+        if (document == null || !"Y".equals(document.getUseYn())) {
+            return "redirect:/company/esg_disclosure";
+        }
+        model.addAttribute("doc", document);
+        return "company/esg_preview";
     }
 
 

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ko" xmlns:th="http://www.thymeleaf.org"
+	xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout"
+	layout:decorator="admin/layout/dataLayout">
+
+	<th:block layout:fragment="title">
+		<title>ESG 자료 관리</title>
+	</th:block>
+
+	<th:block layout:fragment="add-css">
+		<style>
+			.esg-table th, .esg-table td { padding: 0.9rem 0.75rem; text-align: center; white-space: nowrap; }
+			.esg-table .esg-title { text-align: left; white-space: normal; word-break: keep-all; }
+			.esg-title a { color: inherit; font-weight: 600; }
+			.esg-title a:hover { text-decoration: underline; }
+			.esg-table .form-switch { display: inline-block; min-height: auto; }
+			.dark-layout .content-header .content-header-title { color: #d0d2d6 !important; }
+		</style>
+	</th:block>
+
+	<th:block layout:fragment="add-script">
+		<script>
+			// 바뀐 값만 보내 노출 전환과 삭제를 함께 처리
+			function update(data, message) {
+				if (!confirm(message)) {
+					location.reload();
+					return;
+				}
+				$.post('/admin/manage/esg/save', data)
+					.done(function(res) {
+						if (!res.result) alert('처리에 실패하였습니다.');
+						location.reload();
+					})
+					.fail(function() {
+						alert('처리에 실패하였습니다.');
+						location.reload();
+					});
+			}
+
+			$('.use-toggle').on('change', function() {
+				update({ idx: this.dataset.idx, useYn: this.checked ? 'Y' : 'N' }, '노출 여부를 변경하시겠습니까?');
+			});
+			$('.btn-delete').on('click', function() {
+				update({ idx: this.dataset.idx, deleteYn: 'Y' }, '삭제하시겠습니까?');
+			});
+		</script>
+	</th:block>
+
+	<th:block layout:fragment="content">
+	<div class="app-content content">
+		<div class="content-overlay"></div>
+		<div class="header-navbar-shadow"></div>
+		<div class="content-wrapper container-xxl p-0">
+			<div class="content-header row">
+				<div class="col-12 mb-2">
+					<h2 class="content-header-title float-start mb-0">ESG 자료 관리</h2>
+					<div class="breadcrumb-wrapper">
+						<ol class="breadcrumb">
+							<li class="breadcrumb-item">홍보</li>
+							<li class="breadcrumb-item active">ESG 자료</li>
+						</ol>
+					</div>
+				</div>
+			</div>
+			<div class="content-body">
+				<!-- 검색 -->
+				<form class="card" method="get">
+					<div class="card-body row g-1">
+						<div class="col-md-2">
+							<select class="form-select" name="domain" aria-label="영역" th:field="${params.domain}">
+								<option value="">전체 영역</option>
+								<option value="E">환경경영 (E)</option>
+								<option value="S">사회적 가치 (S)</option>
+								<option value="G">지배구조 (G)</option>
+							</select>
+						</div>
+						<div class="col-md-2">
+							<select class="form-select" name="useYn" aria-label="노출 여부" th:field="${params.useYn}">
+								<option value="">전체 노출</option>
+								<option value="Y">노출</option>
+								<option value="N">숨김</option>
+							</select>
+						</div>
+						<div class="col-md-4">
+							<input type="text" class="form-control" name="title" placeholder="제목" aria-label="제목" th:value="${params.title}" />
+						</div>
+						<div class="col-md-4">
+							<button type="submit" class="btn btn-primary me-1">조회</button>
+							<a class="btn btn-outline-secondary" th:href="@{/admin/manage/esg/list}">초기화</a>
+						</div>
+					</div>
+				</form>
+
+				<!-- 목록 -->
+				<div class="card">
+					<div class="card-header">
+						<h4 class="card-title" th:text="|총 ${#lists.size(documents)}건|"></h4>
+						<a class="btn btn-primary" th:href="@{/admin/manage/esg/form}">새 자료 등록</a>
+					</div>
+					<div class="table-responsive">
+						<table class="table table-hover esg-table">
+							<thead>
+								<tr>
+									<th>영역</th>
+									<th>순서</th>
+									<th>분류</th>
+									<th class="esg-title">제목</th>
+									<th>등록일</th>
+									<th>노출</th>
+									<th>등록자</th>
+									<th>최종 수정</th>
+									<th>관리</th>
+								</tr>
+							</thead>
+							<tbody>
+								<tr th:if="${#lists.isEmpty(documents)}">
+									<td colspan="9">등록된 자료가 없습니다.</td>
+								</tr>
+								<tr th:each="doc : ${documents}">
+									<td th:switch="${doc.domain}">
+										<span th:case="E" class="badge badge-light-success">환경경영</span>
+										<span th:case="S" class="badge badge-light-info">사회적 가치</span>
+										<span th:case="G" class="badge badge-light-warning">지배구조</span>
+									</td>
+									<td th:text="${doc.sortOrder}"></td>
+									<td th:text="${doc.category}"></td>
+									<td class="esg-title"><a th:href="${doc.fileUrl}" target="_blank" rel="noopener" th:text="${doc.title}"></a></td>
+									<td th:text="${doc.regDate}"></td>
+									<td>
+										<div class="form-check form-switch">
+											<input type="checkbox" class="form-check-input use-toggle" aria-label="노출 여부"
+												th:data-idx="${doc.idx}" th:checked="${doc.useYn == 'Y'}" />
+										</div>
+									</td>
+									<td th:text="${doc.regId}"></td>
+									<td><span th:text="${doc.modId}"></span><br /><small th:text="${doc.updatedAt}"></small></td>
+									<td>
+										<a class="btn btn-primary btn-sm" th:href="@{/admin/manage/esg/form(idx=${doc.idx})}">수정</a>
+										<button type="button" class="btn btn-outline-danger btn-sm btn-delete" th:data-idx="${doc.idx}">삭제</button>
+									</td>
+								</tr>
+							</tbody>
+						</table>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<div class="sidenav-overlay"></div>
+	<div class="drag-target"></div>
+	</th:block>
+</html>
